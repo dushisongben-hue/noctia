@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" role="img" aria-label="NOCTIA">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+  </defs>
+  <path d="M38 6a26 26 0 1 0 14 47A30 30 0 0 1 38 6z" fill="url(#g)"/>
+  <path d="M14 44c6-3 12-3 18 0v10c-6-3-12-3-18 0z M32 44c6-3 12-3 18 0v10c-6-3-12-3-18 0z" fill="#fff" opacity=".92"/>
+  <text x="72" y="42" font-family="sans-serif" font-size="30" font-weight="700" fill="#f5f3ff" letter-spacing="4">NOCTIA</text>
+</svg>

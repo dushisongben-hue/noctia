@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+# Thin / user-private pages are SPA hash routes (#/favorites, #/admin) and are not separate URLs,
+# so they are not listed in sitemap.xml. Admin must never be indexed if split out in future: Disallow: /admin
+Disallow: /admin
+Sitemap: https://noctia.example.pages.dev/sitemap.xml

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPAのため主要ハッシュルートはインデックス対象外になりやすい。将来SSR/静的生成へ移行時に作品詳細URLを列挙すること（docs/DATABASE.md参照）。 -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://noctia.example.pages.dev/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
+</urlset>

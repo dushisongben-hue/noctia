@@ -1,0 +1,21 @@
+name: update-data
+# 課金・自動実行を避けるため手動実行のみ。定期実行したい場合は運営者が schedule を有効化すること。
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: "0 3 * * *"
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python3 scripts/fetch_openbd.py scripts/isbns.txt data/pending.json
+      - run: |
+          git config user.name "noctia-bot"; git config user.email "bot@localhost"
+          git add data/pending.json
+          git diff --cached --quiet || git commit -m "data: openBD pending queue update"
+          git push
