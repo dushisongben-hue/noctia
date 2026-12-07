@@ -10,6 +10,7 @@ function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, (c) => (
 function el(html) { const d = document.createElement("div"); d.innerHTML = html; return d; }
 const app = document.getElementById("app");
 let WORKS = [];
+let AFF = { stores: [] };
 const todayStr = () => new Date().toISOString().slice(0, 10);
 
 /* ---------- age gate ---------- */
@@ -26,18 +27,28 @@ async function loadData() {
   let base = [], demo = [];
   try { base = await (await fetch("data/works.json")).json(); } catch (e) { logError("works.json読込失敗"); }
   try { demo = await (await fetch("data/demo-works.json")).json(); } catch (e) { logError("demo-works.json読込失敗"); }
+  try { AFF = await (await fetch("data/affiliate.json")).json(); } catch (e) { logError("affiliate.json読込失敗"); }
   const local = LS.get("noctia_works", []);
   const map = new Map();
   [...base, ...demo, ...local].forEach((w) => map.set(w.id, w));
   WORKS = [...map.values()];
 }
-const pub = () => WORKS.filter((w) => w.review_status === "approved");
+const pub = () => WORKS.filter((w) => w.review_status === "approved" || w.review_status === "published");
+/* 購入リンク: 作品に store の url がある場合のみ。affiliate_id 設定時はテンプレートで差し替え、空なら通常URL。 */
+function storeURL(s, w) {
+  const url = (s && s.url || "").trim();
+  if (!url) return null;
+  const st = (AFF.stores || []).find((x) => x.name === s.name);
+  if (st && st.affiliate_id) return (st.url_template || "{url}").replaceAll("{affiliate_id}", st.affiliate_id).replaceAll("{isbn}", (w && w.isbn) || "").replaceAll("{url}", url);
+  return url;
+}
+function detailHref(w) { return (w.review_status === "published" && !w.demo && w.isbn) ? `works/${w.isbn}.html` : `#/work/${w.id}`; }
 function coverHTML(w) {
   if (w.image_license_confirmed && w.cover_url) return `<div class="cover"><img src="${esc(w.cover_url)}" alt="${esc(w.title)}"></div>`;
   return `<div class="cover">${esc(w.title)}</div>`;
 }
 function cardHTML(w) {
-  return `<article class="card">${coverHTML(w)}<h3><a href="#/work/${esc(w.id)}">${esc(w.title)}</a></h3>
+  return `<article class="card">${coverHTML(w)}<h3><a href="${esc(detailHref(w))}">${esc(w.title)}</a></h3>
   ${w.demo ? '<span class="badge demo">DEMO（実在しないテストデータ）</span>' : ""} ${w.sale ? '<span class="badge sale">セール</span>' : ""}
   ${w.bonuses && w.bonuses.length ? '<span class="badge">特典あり</span>' : ""}
   <p>${esc(w.author)}｜${esc(w.publisher)}<br>発売日: ${esc(w.release_date)}｜${esc(w.price)}円｜形式: ${esc(w.format)}</p>
@@ -59,6 +70,7 @@ function pageHome() {
   const today = list.filter((w) => w.release_date === t);
   const upcoming = list.filter((w) => w.release_date >= t).sort((a, b) => a.release_date.localeCompare(b.release_date)).slice(0, 6);
   app.innerHTML = `<h1>NOCTIA — 成年コミック・同人の発売日／特典／セール図鑑</h1>
+  <div class="ad-slot" hidden></div>
   <p>成人向け漫画・同人誌・電子書籍の正規商品情報を整理する図鑑です。作品そのものの配信は行いません。</p>
   <form id="qform"><input name="q" placeholder="タイトル・作者で検索" style="width:70%"><button>検索</button></form>
   <h2>本日発売</h2><div class="grid">${today.map(cardHTML).join("") || "<p>本日発売の登録作品はありません。</p>"}</div>
@@ -112,7 +124,7 @@ function pageWork(id) {
   <tr><th>形式</th><td>${esc(w.format)}</td></tr></table><p>${esc(w.description || "")}</p>
   <h2>購入特典</h2>${(w.bonuses || []).map((b) => `<p>${esc(b.store)}：${esc(b.type)}（${esc(b.condition || "")}／${esc(b.period || "")}）</p>`).join("") || "<p>登録された特典はありません。</p>"}
   ${w.sale ? `<h2>セール</h2><p>${esc(w.sale.store)}：${esc(w.sale.discount_percent)}%OFF 〜${esc(w.sale.ends_at)} ${esc(w.sale.note || "")}</p>` : ""}
-  <h2>正規販売元</h2>${(w.stores || []).map((s) => `<p><a href="${esc(s.url)}" rel="nofollow sponsored noopener" target="_blank">${esc(s.name)}</a> ${esc(s.price)}円</p>`).join("")}
+  <h2>正規販売元</h2>${(w.stores || []).map((s) => { const u = storeURL(s, w); return u ? `<p><a href="${esc(u)}" rel="nofollow sponsored noopener" target="_blank">${esc(s.name)}</a> ${esc(s.price)}円</p>` : `<p>${esc(s.name)}（リンク準備中）</p>`; }).join("") || "<p>販売元リンク準備中</p>"}
   <p><button data-fav="${esc(w.id)}">☆ お気に入り</button> <button class="sub" id="plan">購入予定に追加</button> <button class="sub" id="owned">購入済みに追加</button></p></article>
   <script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "Book", name: w.title, author: w.author, isbn: w.isbn || undefined, datePublished: w.release_date })}</` + `script>`;
   bindFav(app);

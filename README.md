@@ -32,23 +32,35 @@ cd noctia && python3 -m http.server 8000
 
 ## データについて（重要）
 
-- `data/works.json` は空配列（実データ未投入）。架空情報を実在と偽ることはしません。
+- `data/works.json` には実在の成年コミック **20件** を登録済み（2026-12-08、出典で発売日・税込価格・レーベルを検証のうえ `review_status: "published"` で昇格。詳細は docs/DATA_STATUS.md、各レコードの `verified_note` 参照）。
+- `data/pending.json` は現在 0件（20件全件が昇格条件を満たした）。
 - `data/demo-works.json` の3件は**実在しない動作確認用テストデータ**（`demo:true`、画面に DEMO バッジ表示、公開データと分離）。
 - スキーマ例は `data/sample-schema.json`。
-- 画像は `image_license_confirmed=true` のものだけ表示し、それ以外はプレースホルダ表示です。
+- 画像は `image_license_confirmed=true` のものだけ表示し、それ以外はプレースホルダ表示です（登録20件は全件 表紙画像なし＝プレースホルダ）。
+- 店舗別購入特典・セール・販売元リンクは登録20件すべて未登録（未確認であり「特典なし」と断定したものではない）。
+
+## 静的詳細ページ（SEO）
+
+- `python3 scripts/gen_pages.py` で `works/<isbn>.html`（現在20件）を生成し、`sitemap.xml` を再構築する。各ページに固有 title/meta description/canonical/OGP/JSON-LD（Book/Product）、成人向け注意とトップの年齢ゲートへの導線を配置。
+- SPAの作品カードは、公開済み（published）作品について静的詳細ページへ優先リンクする。
+
+## 収益化について（未開始）
+
+- **収益化は未開始**。アフィリエイト契約は一切結んでおらず、`data/affiliate.json` の `affiliate_id` は全店舗 空文字（未設定）。
+- 構造のみ用意済み: 作品に販売元URL（stores[].url）がある場合のみ購入リンクを表示し、affiliate_id が空なら通常URL、設定済みなら各店舗の `url_template`（`{url}`/`{affiliate_id}`/`{isbn}` 置換）でリンクを生成する。url_template はプレースホルダ形式で、加入時に各プログラム公式の正式フォーマットへ差し替えること。
+- 広告枠はプレースホルダ div（`ad-slot`、初期は非表示・空）をトップと詳細ページに配置したのみで、広告配信は行っていない。
 
 ## デプロイ手順（運営者が行う作業）
 
-1. GitHub アカウントで新規リポジトリを作成し、本ディレクトリを push
-2. Cloudflare アカウントを作成し Pages プロジェクトを GitHub リポジトリと接続（ビルドコマンドなし、出力ディレクトリ `/`）
-3. 公開前に Cloudflare 規約を再確認し、`index.html` / `sitemap.xml` / `robots.txt` 内の `noctia.example.pages.dev` を実際のURLへ置換
-4. Google Search Console へ登録（任意）
-
-※ 本プロジェクトでは外部サービスへの新規登録・デプロイ・公開は行っていません（運営者のアカウント作成と承認が必要なため）。
+1. ~~GitHub アカウントで新規リポジトリを作成し、本ディレクトリを push~~ → 実施済み: https://github.com/dushisongben-hue/noctia
+2. ~~Cloudflare Pages へ公開~~ → 実施済み: https://noctia-cmk.pages.dev （Freeプラン、Direct Upload、カスタムドメインなし）
+3. 更新時: `scripts/gen_pages.py` を実行してから、サイト一式を zip 化し Cloudflare Pages へ再アップロード（または GitHub へ push）
+4. Google Search Console へ登録（任意・未実施）
 
 ## 残存課題
 
-- SPA（ハッシュルーティング）のため作品詳細ページのSEOは限定的。将来は静的生成/SSR化が望ましい
+- 静的詳細ページは生成済み（20件）だが、SPA側ページ（カレンダー等）はハッシュルーティングのまま。詳細ページの本番反映には再デプロイが必要
 - 管理画面はブラウザ内ゲートのみで、複数人運用・サーバー側認証なし
-- 実データ（実在作品）の投入は未実施。openBD経由で pending 投入→人間確認→公開の運用が必要
+- 登録は20件のみ。openBD経由で pending 投入→出典検証→公開の運用を継続する必要あり。特典・セール・販売元リンクは全件未登録
 - セール/特典情報の自動取得は未実装（出典の利用許諾が確認できるフィードが限られるため手動登録が前提）
+- 収益化は未開始（affiliate構造のみ。契約・ID設定は運営者の判断待ち）

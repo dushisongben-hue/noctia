@@ -1,5 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- SPAのため主要ハッシュルートはインデックス対象外になりやすい。将来SSR/静的生成へ移行時に作品詳細URLを列挙すること（docs/DATABASE.md参照）。 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://noctia-cmk.pages.dev/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://noctia-cmk.pages.dev/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://noctia-cmk.pages.dev/works/9784868120742.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://noctia-cmk.pages.dev/works/9784868120629.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://noctia-cmk.pages.dev/works/9784868120353.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://noctia-cmk.pages.dev/works/9784868120681.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://noctia-cmk.pages.dev/works/9784868120650.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://noctia-cmk.pages.dev/works/9784868120643.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://noctia-cmk.pages.dev/works/9784868120728.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://noctia-cmk.pages.dev/works/9784868120605.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://noctia-cmk.pages.dev/works/9784868120599.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://noctia-cmk.pages.dev/works/9784845869640.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://noctia-cmk.pages.dev/works/9784867721247.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://noctia-cmk.pages.dev/works/9784865377422.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://noctia-cmk.pages.dev/works/9784866538891.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://noctia-cmk.pages.dev/works/9784866539270.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://noctia-cmk.pages.dev/works/9784866539195.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://noctia-cmk.pages.dev/works/9784866539218.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://noctia-cmk.pages.dev/works/9784866539256.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://noctia-cmk.pages.dev/works/9784799221297.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://noctia-cmk.pages.dev/works/9784799221402.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://noctia-cmk.pages.dev/works/9784799221419.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
