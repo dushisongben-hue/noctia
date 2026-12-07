@@ -26,3 +26,4 @@
 | 13 | データ昇格検証 | works.json 全20件で title/author/publisher/release_date が非空、review_status=published、demo=false を確認 | OK。pending 残留 0件 |
 
 未実施: 実ブラウザでの目視・タップ操作テスト（SPAカードから静的ページへの遷移含む）、公開URLへの再デプロイ（親側で実施）。
+| 7 | 夜間バッチ2反映 | works.json=48件・特典2件、gen_pages再生成48ページ、sitemap 49 URL、node --check OK、http.serverで主要5パス HTTP 200 | OK |
