@@ -122,7 +122,7 @@ function pageWork(id) {
   <tr><th>出版社</th><td>${esc(w.publisher)}</td></tr><tr><th>レーベル</th><td>${esc(w.label || "-")}</td></tr>
   <tr><th>発売日</th><td>${esc(w.release_date)}</td></tr><tr><th>価格</th><td>${esc(w.price)}円</td></tr>
   <tr><th>ジャンル</th><td>${esc((w.genres || []).join("、"))}</td></tr><tr><th>ISBN</th><td>${esc(w.isbn || "-")}</td></tr>
-  <tr><th>形式</th><td>${esc(w.format)}</td></tr></table><p>${esc(w.description || "")}</p>
+  <tr><th>形式</th><td>${esc(w.format)}</td></tr>${w.pages ? `<tr><th>ページ数</th><td>${esc(w.pages)}（${esc(w.pages_basis || "")}）</td></tr>` : ""}</table><p>${esc(w.description || "")}</p>
   <h2>購入特典</h2>${(w.bonuses || []).map((b) => `<p>${esc(b.store)}：${esc(b.type)}（${esc(b.condition || "")}／${esc(b.period || "")}）</p>`).join("") || "<p>登録された特典はありません。</p>"}
   ${w.sale ? `<h2>セール</h2><p>${esc(w.sale.store)}：${esc(w.sale.discount_percent)}%OFF 〜${esc(w.sale.ends_at)} ${esc(w.sale.note || "")}</p>` : ""}
   <h2>正規販売元</h2>${(w.stores || []).map((s) => { const u = storeURL(s, w); return u ? `<p><a href="${esc(u)}" rel="nofollow sponsored noopener" target="_blank">${esc(s.name)}</a> ${esc(s.price)}円</p>` : `<p>${esc(s.name)}（リンク準備中）</p>`; }).join("") || "<p>販売元リンク準備中</p>"}

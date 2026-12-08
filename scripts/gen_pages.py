@@ -58,6 +58,7 @@ def page_html(w, affiliate_stores):
         else:
             store_rows.append(f'<p>{e(s.get("name", ""))}（リンク準備中）</p>')
     stores_html = "".join(store_rows) if store_rows else "<p>販売元リンク準備中</p>"
+    pages_row = f'<tr><th>ページ数</th><td>{w["pages"]}（{e(w.get("pages_basis") or "")}）</td></tr>' if w.get("pages") else ""
     bonuses = w.get("bonuses") or []
     bonuses_html = "".join(
         f'<p>{e(b.get("store", ""))}：{e(b.get("type", ""))}（{e(b.get("condition") or "")}／{e(b.get("period") or "")}）</p>'
@@ -113,6 +114,7 @@ def page_html(w, affiliate_stores):
 <tr><th>価格（税込）</th><td>{price}円</td></tr>
 <tr><th>ISBN</th><td>{e(isbn)}</td></tr>
 <tr><th>形式</th><td>紙書籍</td></tr>
+{pages_row}
 </table>
 <p>{e(w.get("description") or "")}</p>
 <h2>購入特典</h2>
