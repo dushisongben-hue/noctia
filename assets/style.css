@@ -15,6 +15,7 @@ button{background:var(--accent);border:none;cursor:pointer;font-weight:600}butto
 table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid var(--border);padding:.4rem;text-align:left;font-size:.9rem}
 .cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}.cal .d{background:var(--surface);border:1px solid var(--border);border-radius:8px;min-height:64px;padding:.3rem;font-size:.8rem}
 .cal .d.today{outline:2px solid var(--accent)}
+#agegate[hidden]{display:none!important}
 #agegate{position:fixed;inset:0;background:#050408f2;z-index:100;display:flex;align-items:center;justify-content:center;padding:1rem}
 #agegate .box{max-width:520px;background:var(--surface);border:1px solid var(--accent);border-radius:16px;padding:2rem;text-align:center}
 footer{border-top:1px solid var(--border);padding:1.5rem 1rem;color:var(--muted);font-size:.85rem;max-width:1100px;margin:2rem auto 0}

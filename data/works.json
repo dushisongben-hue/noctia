@@ -15,7 +15,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120742.jpg",
   "image_license_confirmed": false,
   "description": "総ページ数440Pの超ボリューム完全保存版!! あの興奮を大判B5サイズでふたたび……1st単行本『はじらいブレイク』、2nd単行本『レンアイサンプル』珠玉の収録作に加え、単行本未収録作品や新規描き下ろしも追加!! さらに限定トレーディングカードも3種封入のスペシャル仕様",
   "source": "openBD",
@@ -25,7 +25,8 @@
   "adult_evidence": "ワニマガジン社公式新刊案内PDFに『成年マーク付き』と明記",
   "verified_note": "発売日・価格: ワニマガジン社公式新刊案内PDF（搬入予定日2025-11-21）およびHMV/駿河屋の定価3,740円・発売日2025/11/21と一致。本体3,400円。レーベルはopenBD series。",
   "pages": 440,
-  "pages_basis": "paper（B5判）"
+  "pages_basis": "paper（B5判）",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120629",
@@ -43,7 +44,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120629.jpg",
   "image_license_confirmed": false,
   "description": "純愛モノからハード調教、現実改変まで――多彩な技でオールジャンル＆オンリーワンのエロ漫画が集結!! きれいなものを汚す快感を味わいつくす、気鋭作家・アサオミ志群のワニマガジン初単行本!!",
   "source": "openBD",
@@ -53,7 +54,8 @@
   "adult_evidence": "NDL書誌に『成年コミック』の注記、WANIMAGAZINE COMICS SPECIAL",
   "verified_note": "発売日: 丸善ジュンク堂ネットストア発売日2025/08/29、Sony Reader Store書誌発売日2025.08.29。価格: 本体1,300円→税込1,430円（書店定価表示と一致）。",
   "pages": 171,
-  "pages_basis": "digital"
+  "pages_basis": "digital",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120353",
@@ -71,7 +73,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120353.jpg",
   "image_license_confirmed": false,
   "description": "憧れのクラスメイト、ドSな図書館司書ちゃん、バブみたっぷりな妹弟子……純愛濃厚100％で描く卑猥でウブな恋。思春期オトメの可愛さバクハツ♪ 百済児廿日（くだらじはつか）の1st単行本!!",
   "source": "openBD",
@@ -81,7 +83,8 @@
   "adult_evidence": "NDL書誌に『成年コミック』の注記、WANIMAGAZINE COMICS SPECIAL",
   "verified_note": "発売日: 丸善ジュンク堂・ゲーマーズ発売日2025/02/28。価格: 本体1,200円→税込1,320円。",
   "pages": 169,
-  "pages_basis": "digital"
+  "pages_basis": "digital",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120681",
@@ -99,7 +102,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120681.jpg",
   "image_license_confirmed": false,
   "description": "《恋愛》多め。《ドキドキ》多め。あったか濃いめの王道ラブ仕様。《キス》《愛撫》《じれったさ》たくさんで魅せる、江口ジョーズ待望の2nd単行本!!",
   "source": "openBD",
@@ -109,7 +112,8 @@
   "adult_evidence": "ワニマガジン社『成人向けコミックス注文書』に10月新刊として掲載",
   "verified_note": "発売日: ゲーマーズ2025/10/31。価格: 本体1,300円→税込1,430円。レーベル表記はopenBD seriesに準拠。",
   "pages": 167,
-  "pages_basis": "digital"
+  "pages_basis": "digital",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120650",
@@ -127,7 +131,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120650.jpg",
   "image_license_confirmed": false,
   "description": "一目ぼれした相手は、一見クールで不愛想――だが、脱いだら凄いカラダと性欲の持ち主。人妻と年下学生の本気の情事を描いた『よりみち』三部作を完全収録!! その他、生意気な姪も、無邪気なカノジョも、オール中出し＆背徳セックス満載のえーすけ単行本第7弾!!",
   "source": "openBD",
@@ -137,7 +141,8 @@
   "adult_evidence": "ワニマガジン社『成人向けコミックス注文書』に10月新刊として掲載",
   "verified_note": "発売日: 丸善ジュンク堂・ゲーマーズ2025/10/15（アニメイトの10/17は入荷日表記のため不採用）。価格: 本体1,300円→税込1,430円。",
   "pages": 185,
-  "pages_basis": "digital"
+  "pages_basis": "digital",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120643",
@@ -164,7 +169,7 @@
   ],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120643.jpg",
   "image_license_confirmed": false,
   "description": "美麗でキャラ立ちしたイラストが読者を惹きつけ…荒巻越前先生、待望の第2弾！年上なのに生活力がなくダラしないけれど妖艶な隣人・刈川さんに大学生が振り回される『ちょっと貸して』シリーズ。そして少し地味なカップルが“待ちに待った初体験”に挑む『セックスの約束』を収録。",
   "source": "openBD",
@@ -172,7 +177,8 @@
   "source_url": "https://www.wani.com/wp-content/uploads/2025/11/d7e0d979a760f0ed8094fab7723363fd.pdf",
   "adult_verified": true,
   "adult_evidence": "ワニマガジン社『成人向けコミックス注文書』に9月新刊として掲載",
-  "verified_note": "発売日: 丸善ジュンク堂・とらのあな公式・ゲーマーズ2025/09/30。価格: 本体1,300円→税込1,430円。"
+  "verified_note": "発売日: 丸善ジュンク堂・とらのあな公式・ゲーマーズ2025/09/30。価格: 本体1,300円→税込1,430円。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120728",
@@ -190,7 +196,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120728.jpg",
   "image_license_confirmed": false,
   "description": "えっちして分かること。えっちだけじゃ分からないこと。色々なカンケイと、それに伴うセックスを、魅せる筆致と確かな話作りで描いた全7編! ONAKA初単行本!!",
   "source": "openBD",
@@ -200,7 +206,8 @@
   "adult_evidence": "ワニマガジン社『成人向けコミックス注文書』に11月新刊として掲載。openBDタイトルは『ONAKA作品集』（注文書表記は『性愛カンケイ』）",
   "verified_note": "タイトル訂正: openBDの『ONAKA作品集』は誤りで、カーリル/ゲーマーズ/Sony書誌の『性愛カンケイ』が正。発売日: Sony書誌発売日2025.11.14。価格: 本体1,300円→税込1,430円。",
   "pages": 177,
-  "pages_basis": "digital"
+  "pages_basis": "digital",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120605",
@@ -218,7 +225,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120605.jpg",
   "image_license_confirmed": false,
   "description": "エルフにケモミミ、魔女に魔術師! 異世界の種族差やスキルを活かした、喰うか喰われるかの会心スケベライフ!! かに村えびおがお届けする、楽しくヌケる異世快楽天コミックス爆誕♪",
   "source": "openBD",
@@ -228,7 +235,8 @@
   "adult_evidence": "ワニマガジン社『成人向けコミックス注文書』に8月新刊として掲載",
   "verified_note": "発売日: Sony書誌発売日2025.08.29、ゲーマーズ2025/08/29。価格: 本体1,300円→税込1,430円。",
   "pages": 167,
-  "pages_basis": "digital"
+  "pages_basis": "digital",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120599",
@@ -285,7 +293,7 @@
   ],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120599.jpg",
   "image_license_confirmed": false,
   "description": "《激しめだけど、気軽にヌケるLOVEなプレイが盛りだくさん!!》性にヤンチャな女のコたちと楽しくヤリあるスケベライフ! ちっちゃな♀からおっきな♀まで豊富に取りそろえたkonnyaku初単行本がついに登場!!",
   "source": "openBD",
@@ -295,7 +303,8 @@
   "adult_evidence": "ワニマガジン社『成人向けコミックス注文書』に8月新刊として掲載",
   "verified_note": "発売日: とらのあな公式・カーリル・ゲーマーズ2025/08/12。価格: 本体1,300円→税込1,430円。",
   "pages": 164,
-  "pages_basis": "paper（カーリル）"
+  "pages_basis": "paper（カーリル）",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784845869640",
@@ -313,7 +322,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784845869640.jpg",
   "image_license_confirmed": false,
   "description": "即ハメッ！乱交ッ!!超巨乳ヒロインたちのことごとくを犯し尽くす！",
   "source": "openBD",
@@ -323,7 +332,8 @@
   "adult_evidence": "NDL書誌に『成年コミック』の注記、SPコミックス クリベロンcomics（リイド社）",
   "verified_note": "発売日: 丸善ジュンク堂・アニメイト2025/09/12。価格: 本体1,200円→税込1,320円。レーベルはNDL/openBD series。",
   "pages": 205,
-  "pages_basis": "paper（NDL）"
+  "pages_basis": "paper（NDL）",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867721247",
@@ -341,7 +351,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867721247.jpg",
   "image_license_confirmed": false,
   "description": "愛妻家の高校教師・上原貴大（32）は、ガールズバーで出会った美少女・梅衣（めい）からの強引な誘いで断り切れずにエッチをしてしまう。再会した際、梅衣の家に引きずり込まれた貴大は、彼女がSNSに投稿するハメ撮り動画の“竿役”兼スマホ撮影カメラマンとして酷使されることになるが・・・。表題作全6話に加え『美少女JDと付き合う条件教えます』全3話を収録!!",
   "source": "openBD",
@@ -349,7 +359,8 @@
   "source_url": "https://ndlsearch.ndl.go.jp/books/R100000002-I033935499",
   "adult_verified": true,
   "adult_evidence": "NDL書誌に『成年コミック』の注記、エンジェルコミックス",
-  "verified_note": "発売日: 丸善ジュンク堂・アニメイト2025/02/17。価格: 本体1,200円→税込1,320円。"
+  "verified_note": "発売日: 丸善ジュンク堂・アニメイト2025/02/17。価格: 本体1,200円→税込1,320円。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784865377422",
@@ -367,7 +378,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784865377422.jpg",
   "image_license_confirmed": false,
   "description": "淫らな彼女たちの快楽の形！巻頭の『One's Mind』をはじめ、『隣の子』『Hメール』などを収録したOKAWARI最新単行本!",
   "source": "openBD",
@@ -375,7 +386,8 @@
   "source_url": "https://ndlsearch.ndl.go.jp/books/R100000002-I033949712",
   "adult_verified": true,
   "adult_evidence": "NDL書誌に『成年コミック』の注記、GENESYS COMICS（鉄人社）",
-  "verified_note": "発売日: アニメイト2025/03/05。価格: 本体1,300円→税込1,430円。NDL出版事項はゲネシス（出版）/鉄人社（頒布）のため出版社は頒布元の鉄人社を維持。レーベルはGENESYS COMICS。"
+  "verified_note": "発売日: アニメイト2025/03/05。価格: 本体1,300円→税込1,430円。NDL出版事項はゲネシス（出版）/鉄人社（頒布）のため出版社は頒布元の鉄人社を維持。レーベルはGENESYS COMICS。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866538891",
@@ -393,7 +405,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866538891.jpg",
   "image_license_confirmed": false,
   "description": "平凡な若妻、由美子は町内会旅行の下見のため、町内会長と共に一泊旅行に出かけることになる。しかしそれは、町内会長が仕組んだ淫欲の罠だった…累計15万ダウンロード越え！ 人妻NTRの帝王・あらくれの人気シリーズがまとめて読める決定版コミックが上下巻で登場！",
   "source": "openBD",
@@ -401,7 +413,8 @@
   "source_url": "https://ndlsearch.ndl.go.jp/books/R100000002-I034145577",
   "adult_verified": true,
   "adult_evidence": "NDL書誌に『成年コミック』の注記、メガストアコミックス（コアマガジン）",
-  "verified_note": "作者補完: NDL書誌（あらくれ著）。発売日: ゲーマーズ・アニメイト2025/06/27（従来の202507は月のみのため日付を確定）。価格: 本体1,091円→税込1,200円。"
+  "verified_note": "作者補完: NDL書誌（あらくれ著）。発売日: ゲーマーズ・アニメイト2025/06/27（従来の202507は月のみのため日付を確定）。価格: 本体1,091円→税込1,200円。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866539270",
@@ -419,7 +432,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866539270.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "openBD",
@@ -427,7 +440,8 @@
   "source_url": "https://order.coremagazine.co.jp/wp-content/uploads/2025/09/2509seinen.pdf",
   "adult_verified": true,
   "adult_evidence": "コアマガジン公式注文書でメガストアコミックス『☆成年コミックス』と明記",
-  "verified_note": "発売日・価格: コアマガジン公式注文書PDF（10月24日発売・定価1,370円税込）。レーベルNo.826。"
+  "verified_note": "発売日・価格: コアマガジン公式注文書PDF（10月24日発売・定価1,370円税込）。レーベルNo.826。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866539195",
@@ -445,7 +459,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866539195.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "openBD",
@@ -453,7 +467,8 @@
   "source_url": "https://order.coremagazine.co.jp/wp-content/uploads/2025/09/2509seinen.pdf",
   "adult_verified": true,
   "adult_evidence": "コアマガジン公式注文書でメガストアコミックス『☆成年コミックス』と明記",
-  "verified_note": "発売日・価格: コアマガジン公式注文書PDF 2508seinen.pdf（9月26日発売・定価1,480円税込）。ゲーマーズの1,479円は端数処理のため出版社定価を採用。レーベルNo.820。"
+  "verified_note": "発売日・価格: コアマガジン公式注文書PDF 2508seinen.pdf（9月26日発売・定価1,480円税込）。ゲーマーズの1,479円は端数処理のため出版社定価を採用。レーベルNo.820。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866539218",
@@ -471,7 +486,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866539218.jpg",
   "image_license_confirmed": false,
   "description": "大好評ハードクリトリス調教シリーズ『雌チ○ポ狩リ。』シリーズ全3話を始め、全ヒロイン無様にアクメへと溺れていくハードエロストーリーをたっぷりとお届けするヌキ特化最終兵器・せぶんがーコアマガジン初単行本！",
   "source": "openBD",
@@ -479,7 +494,8 @@
   "source_url": "https://order.coremagazine.co.jp/wp-content/uploads/2025/09/2509seinen.pdf",
   "adult_verified": true,
   "adult_evidence": "コアマガジン公式注文書でメガストアコミックス『☆成年コミックス』と明記",
-  "verified_note": "発売日: ゲーマーズ・アニメイト2025/09/30。価格: コアマガジン公式注文書の定価1,480円税込（書店の1,479円は端数処理）。レーベルNo.823。"
+  "verified_note": "発売日: ゲーマーズ・アニメイト2025/09/30。価格: コアマガジン公式注文書の定価1,480円税込（書店の1,479円は端数処理）。レーベルNo.823。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866539256",
@@ -497,7 +513,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866539256.jpg",
   "image_license_confirmed": false,
   "description": "母を失った兄妹、その父親の再婚相手の連れ子は同じ学校のいけ好かないイケメン・弘樹だった。その日から兄にとって地獄の日々が始まる…激しい恋情、肉欲、嫉妬、すれちがい、破滅…そして、あやふやで、頼りない『純愛』──荒井啓、衝撃と余韻の物語",
   "source": "openBD",
@@ -505,7 +521,8 @@
   "source_url": "https://order.coremagazine.co.jp/wp-content/uploads/2025/09/2509seinen.pdf",
   "adult_verified": true,
   "adult_evidence": "コアマガジン公式注文書でメガストアコミックス『☆成年コミックス』と明記",
-  "verified_note": "発売日: 丸善ジュンク堂・駿河屋2025/10/03。価格: 定価2,200円税込（コアマガジン公式注文書・本体2,000円）。レーベルNo.825。"
+  "verified_note": "発売日: 丸善ジュンク堂・駿河屋2025/10/03。価格: 定価2,200円税込（コアマガジン公式注文書・本体2,000円）。レーベルNo.825。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784799221297",
@@ -523,7 +540,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784799221297.jpg",
   "image_license_confirmed": false,
   "description": "男なんて嫌い…そう思っていたのに……！レズヒロインたちが肉棒でよがり、オスの虜になっていく禁断のアンソロジー！",
   "source": "openBD",
@@ -531,7 +548,8 @@
   "source_url": "https://www.ktcom.jp/hansoku/pdf/2026_02/novel_comic.pdf",
   "adult_verified": true,
   "adult_evidence": "キルタイムコミュニケーション公式販促PDF『成年コミックス 2月新刊のご案内』に掲載。openBDは未登録（2026年2月発売予定のためと推測）",
-  "verified_note": "openBD未登録のためキルタイムコミュニケーション公式販促PDF（本体1,300円）＋アニメイト/ゲーマーズ発売日2026/02/25・税込1,430円で補完。アンソロジー（収録作家: からすま弐式、舞猫ルル、SHUKO、高梨志郎、シヲリイタ、無色三太郎、ジンナイ、セレス龍 他）。"
+  "verified_note": "openBD未登録のためキルタイムコミュニケーション公式販促PDF（本体1,300円）＋アニメイト/ゲーマーズ発売日2026/02/25・税込1,430円で補完。アンソロジー（収録作家: からすま弐式、舞猫ルル、SHUKO、高梨志郎、シヲリイタ、無色三太郎、ジンナイ、セレス龍 他）。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784799221402",
@@ -549,7 +567,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784799221402.jpg",
   "image_license_confirmed": false,
   "description": "ダークハードファンタジーHが大人気の煌野一人オリジナル同人誌が書籍版で登場！ 魑魅魍魎はびこる現代において、魔に対抗する技を所持する退魔部女子校生たち。彼女たちは、怪異の苗床、石化しオナホ化、寄生され同胞の敵になるなど、人としての尊厳を踏みにじられ肉人形へと堕ちていく。電子書籍販売サイトで多大な人気を誇るシリーズ第1弾と第2弾が一冊に！",
   "source": "openBD",
@@ -559,7 +577,8 @@
   "adult_evidence": "キルタイムコミュニケーション公式販促PDF『成年コミックス 2月新刊のご案内』に掲載。openBDは未登録（2026年2月発売予定のためと推測）",
   "verified_note": "openBD未登録のためキルタイムコミュニケーション公式販促PDF（本体1,400円）＋アニメイト/ゲーマーズ発売日2026/02/25・税込1,540円で補完。販促PDFの搬入日2/20ではなく店舗発売日2/25を採用。",
   "pages": 235,
-  "pages_basis": "digital"
+  "pages_basis": "digital",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784799221419",
@@ -577,7 +596,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784799221419.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "openBD",
@@ -585,7 +604,8 @@
   "source_url": "https://www.ktcom.jp/hansoku/pdf/2026_02/novel_comic.pdf",
   "adult_verified": true,
   "adult_evidence": "キルタイムコミュニケーション公式販促PDF『成年コミックス 2月新刊のご案内』に掲載。openBDは未登録（2026年2月発売予定のためと推測）",
-  "verified_note": "openBD未登録のためキルタイムコミュニケーション公式販促PDF（本体1,200円）＋アニメイト/ゲーマーズ発売日2026/02/25・税込1,320円で補完。"
+  "verified_note": "openBD未登録のためキルタイムコミュニケーション公式販促PDF（本体1,200円）＋アニメイト/ゲーマーズ発売日2026/02/25・税込1,320円で補完。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823609053",
@@ -603,7 +623,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823609053.jpg",
   "image_license_confirmed": false,
   "description": "『み～んなナカよくハメ外そ★』褐色ボーイッシュにJKギャル、お姫様生徒会長に淫乱サキュバス、幼馴染の女教師etc..おっぱいも性欲も超ド級なヒロイン勢揃い！描き下ろし漫画20Pを含めた、実用度重視でお届け！濡れすぎ巨乳美女のパイオニア、待望の初コミックスが爆誕！！",
   "source": "NDL/書店公式",
@@ -613,7 +633,8 @@
   "adult_evidence": "成人向けレーベル GOT COMICS（ジーオーティー）の単行本",
   "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ等）の2系統で ISBN・タイトル・作者・発売日・税込価格が一致。openBD登録あり（発売日等は書店データで補完）。",
   "pages": 238,
-  "pages_basis": "digital（デジタル特装版）"
+  "pages_basis": "digital（デジタル特装版）",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823608261",
@@ -631,7 +652,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823608261.jpg",
   "image_license_confirmed": false,
   "description": "しごデキ巨乳上司と…幼馴染三姉妹と…爆乳コスプレ同級生と…♪ イチャイチャ&むっちりラブ10000%で贈る、濃蜜えっち7編を収録!! …王道をイク正統派イチャラブ作家が魅せる待望の初単行本!!!!",
   "source": "NDL/書店公式",
@@ -641,7 +662,8 @@
   "adult_evidence": "成人向けレーベル GOT COMICS（ジーオーティー）の単行本",
   "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ等）の2系統で ISBN・タイトル・作者・発売日・税込価格が一致。openBD登録あり（発売日等は書店データで補完）。",
   "pages": 228,
-  "pages_basis": "digital（デジタル特装版）"
+  "pages_basis": "digital（デジタル特装版）",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823609121",
@@ -659,7 +681,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823609121.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -667,7 +689,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "成人向けレーベル GOT COMICS（ジーオーティー）の単行本",
-  "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ等）の2系統で ISBN・タイトル・作者・発売日・税込価格が一致。openBD登録あり（発売日等は書店データで補完）。"
+  "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ等）の2系統で ISBN・タイトル・作者・発売日・税込価格が一致。openBD登録あり（発売日等は書店データで補完）。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823608209",
@@ -694,7 +717,7 @@
   ],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823608209.jpg",
   "image_license_confirmed": false,
   "description": "初単行本『この恋に気づいて』で話題をさらった、新時代作家だにまるの2nd作品集がついに登場！強気OLの犬上と同僚の猿島は、ケンカばかりの犬猿の仲。いつものように二人は居酒屋で夜通し言い争って…目が覚めると一緒にラブホに！？…comicアンスリウム誌上で好評を博したケンカップルSEXの傑作『もう一度、してみたい。』をはじめ、積極的だにまるヒロインズが勢揃い！",
   "source": "NDL/書店公式",
@@ -704,7 +727,8 @@
   "adult_evidence": "成人向けレーベル GOT COMICS（ジーオーティー）の単行本",
   "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ等）の2系統で ISBN・タイトル・作者・発売日・税込価格が一致。openBD登録あり（発売日等は書店データで補完）。",
   "pages": 274,
-  "pages_basis": "digital（デジタル特装版）"
+  "pages_basis": "digital（デジタル特装版）",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823609169",
@@ -731,7 +755,7 @@
   ],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823609169.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -739,7 +763,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "成人向けレーベル GOT COMICS（ジーオーティー）の単行本",
-  "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ等）の2系統で ISBN・タイトル・作者・発売日・税込価格が一致。openBD登録あり（発売日等は書店データで補完）。"
+  "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ等）の2系統で ISBN・タイトル・作者・発売日・税込価格が一致。openBD登録あり（発売日等は書店データで補完）。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823608711",
@@ -766,7 +791,7 @@
   ],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823608711.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -774,7 +799,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "成人向けレーベル GOT COMICS（ジーオーティー）の単行本",
-  "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ等）の2系統で ISBN・タイトル・作者・発売日・税込価格が一致。openBD登録あり（発売日等は書店データで補完）。"
+  "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ等）の2系統で ISBN・タイトル・作者・発売日・税込価格が一致。openBD登録あり（発売日等は書店データで補完）。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823608650",
@@ -792,7 +818,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823608650.jpg",
   "image_license_confirmed": false,
   "description": "年上オンナ上司と職場で…ナマイキ妹と部屋で…部活の同級生と学校で…etc 切なさも、愛しさも、やらしさも…イケないSEX盛りだくさんでお届け♪ カラー作品や描き下ろしアフターストーリー2篇を収録した230P超の大ボリュームで贈る、エモーショナルでインモラルな待望の2nd単行本!!!",
   "source": "NDL/書店公式",
@@ -802,7 +828,8 @@
   "adult_evidence": "成人向けレーベル GOT COMICS（ジーオーティー）の単行本",
   "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ等）の2系統で ISBN・タイトル・作者・発売日・税込価格が一致。openBD登録あり（発売日等は書店データで補完）。",
   "pages": 236,
-  "pages_basis": "digital"
+  "pages_basis": "digital",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823608643",
@@ -820,7 +847,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823608643.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -828,7 +855,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "成人向けレーベル GOT COMICS（ジーオーティー）の単行本",
-  "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ等）の2系統で ISBN・タイトル・作者・発売日・税込価格が一致。openBD登録あり（発売日等は書店データで補完）。"
+  "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ等）の2系統で ISBN・タイトル・作者・発売日・税込価格が一致。openBD登録あり（発売日等は書店データで補完）。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823609626",
@@ -846,7 +874,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823609626.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -854,7 +882,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "成人向けレーベル GOT COMICS（ジーオーティー）の単行本",
-  "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ等）の2系統で ISBN・タイトル・作者・発売日・税込価格が一致。openBD登録あり（発売日等は書店データで補完）。"
+  "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ等）の2系統で ISBN・タイトル・作者・発売日・税込価格が一致。openBD登録あり（発売日等は書店データで補完）。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823609060",
@@ -872,7 +901,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823609060.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -880,7 +909,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "成人向けレーベル GOT COMICS（ジーオーティー）の単行本",
-  "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ等）の2系統で ISBN・タイトル・作者・発売日・税込価格が一致。openBD登録あり（発売日等は書店データで補完）。"
+  "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ等）の2系統で ISBN・タイトル・作者・発売日・税込価格が一致。openBD登録あり（発売日等は書店データで補完）。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823608865",
@@ -907,7 +937,7 @@
   ],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823608865.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -915,7 +945,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "成人向けレーベル GOT COMICS（ジーオーティー）の単行本",
-  "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ等）の2系統で ISBN・タイトル・作者・発売日・税込価格が一致。openBD登録あり（発売日等は書店データで補完）。"
+  "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ等）の2系統で ISBN・タイトル・作者・発売日・税込価格が一致。openBD登録あり（発売日等は書店データで補完）。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601334",
@@ -941,7 +972,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601334.jpg",
   "image_license_confirmed": false,
   "description": "嬉しいわ♪ もうすっかり私たち専用のおち●ちんね♪美人先輩・舞奈は超エッチなJK！ 新入生の森崎は舞奈の誘いで図書委員会に入るが、仕事を教えてもらいながらの手コキやフェラで毎日ヌかれまくっていた！ だが何故か舞奈は本番をさせてくれない。ガマンが限界の森崎が舞奈に頼み込むと、彼女は森崎を他の図書委員の女子たちの前に連れて行った。森崎は気づいた！ そこに居る女子たちは全員が発情しきっていることを！攻め攻め女子を描けば当代イチのヒットメイカー九栗おいもの最新作！ 美少女軍団に男子学生・森崎が種馬のように発射しまくる超絶品ハーレム！図書室の女豹達（前後編）／職員室の女豹達／生徒会室の女豹達",
   "source": "NDL/書店公式",
@@ -951,7 +982,8 @@
   "adult_evidence": "NDL書誌に成年コミックの注記あり、レーベル MUJIN COMICS",
   "verified_note": "NDL書誌（本体1,109円・成年コミック明記）＋アニメイト/ブックオフ/HMVで発売日・税込価格1,219円が一致。openBDは978486760帯が全件未登録のため出典付きで手動昇格。",
   "pages": 199,
-  "pages_basis": "paper（NDL）"
+  "pages_basis": "paper（NDL）",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601389",
@@ -976,7 +1008,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601389.jpg",
   "image_license_confirmed": false,
   "description": "好きで…好きで…好きでたまらない…、だから、どうしても、君を犯したい…！！主人公は落とし物を拾ってくれた近所の美少女「ゆいか」に一目惚れして以来、彼女を盗撮し続けている。とある雨の日にずぶ濡れのゆいかに欲情し、抑えがきかなくなった主人公は家に押し入り、無理矢理彼女の処女を○すのだった！そして両親が暫く家に帰らない事を知り、居座る主人公。そこに何も知らずに帰宅したゆいかの姉も、主人公の餌食となる…！その姉妹の変化に気が付いた友人が家への侵入を試みるのだが…！！何もない、何もしない、何もできないオレの人生に絶頂期がやってきた。レ○プで彼女たちを喜ばせてあげる！！終わりなき悪夢を君に〈全4話〉",
   "source": "NDL/書店公式",
@@ -984,7 +1016,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌に成年コミックの注記あり、レーベル MUJIN COMICS",
-  "verified_note": "NDL書誌（本体1,109円・成年コミック明記）＋アニメイト/ブックオフ/HMVで発売日・税込価格1,219円が一致。openBDは978486760帯が全件未登録のため出典付きで手動昇格。"
+  "verified_note": "NDL書誌（本体1,109円・成年コミック明記）＋アニメイト/ブックオフ/HMVで発売日・税込価格1,219円が一致。openBDは978486760帯が全件未登録のため出典付きで手動昇格。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601228",
@@ -1014,7 +1047,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601228.jpg",
   "image_license_confirmed": false,
   "description": "もっと調教されたい。開発されたい。壊されたい。君は死ぬまで、僕のお人形。もっと壊してあげる。取り返しがつかないくらいに。［肉人形］多額の借金を残し蒸発した父親。少女には一生かかっても返せない借金を、肩代わりしてくれるという男が現れる。しかしその代償は、死ぬまで男に管理される“人形”になる事だった…！［肉便器法］肉便器法。止まらぬ少子化に対し政府が打った苦肉の策。20歳以上の女性は有無を言わさず肉便器にされ、この国を支える役目を負う。［義父に育てられた少女］幼い頃に両親を亡くした少女は、義父に引き取られた。幸せに暮らしていた二人だったが、少女はある日、義父の秘密がSM調教である事を知ってしまう…。［猿轡の少女］潔癖な風紀委員長・美緒は、教師の不正も厳しく咎めていた。そのため、教師から腹いせにレ●プされてしまう。必死に抗う美緒だったが、何度も犯●れるうちに快楽に狂い、肉便器として堕ちてゆく…！夢幻転生掲載時に波紋を広げた問題作『肉人形』を含む5作を収録！調教凌辱作家・墓場が描く、ホンモノの調教漫画。肉人形／肉便器法／義父に育てられた少女／猿轡の少女／夢の終わり",
   "source": "NDL/書店公式",
@@ -1022,7 +1055,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌に成年コミックの注記あり、レーベル MUJIN COMICS",
-  "verified_note": "NDL書誌（本体1,109円・成年コミック明記）＋アニメイト/ブックオフ/HMVで発売日・税込価格1,219円が一致。openBDは978486760帯が全件未登録のため出典付きで手動昇格。"
+  "verified_note": "NDL書誌（本体1,109円・成年コミック明記）＋アニメイト/ブックオフ/HMVで発売日・税込価格1,219円が一致。openBDは978486760帯が全件未登録のため出典付きで手動昇格。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601242",
@@ -1040,7 +1074,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601242.jpg",
   "image_license_confirmed": false,
   "description": "性欲強めは隠し味？先輩からのお誘いは断れない！でも、その先輩がものすごくエロかったら!?",
   "source": "NDL/書店公式",
@@ -1048,7 +1082,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌に成年コミックの注記あり、レーベル MUJIN COMICS",
-  "verified_note": "NDL書誌（本体1,109円・成年コミック明記）＋アニメイト/ブックオフ/HMVで発売日・税込価格1,219円が一致。openBDは978486760帯が全件未登録のため出典付きで手動昇格。"
+  "verified_note": "NDL書誌（本体1,109円・成年コミック明記）＋アニメイト/ブックオフ/HMVで発売日・税込価格1,219円が一致。openBDは978486760帯が全件未登録のため出典付きで手動昇格。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601433",
@@ -1076,7 +1111,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601433.jpg",
   "image_license_confirmed": false,
   "description": "ド爆乳！ デカ尻！演劇部でAV制作・美術部でハメ撮り生配信・剣道部でチ○ポシゴき、爆乳ビッチな先輩達の肉厚マ○コに大量中出し！！バズれ！AV演劇部／地味でスケベなハメ撮り部／放課後ドスケベナイトプール／放課後ドスケベナイトプール 更衣室編／パシられ剣道部〜お姉さんのシゴき〜／あとがき",
   "source": "NDL/書店公式",
@@ -1086,7 +1121,8 @@
   "adult_evidence": "NDL書誌に成年コミックの注記あり、レーベル MUJIN COMICS",
   "verified_note": "NDL書誌（本体1,109円・成年コミック明記）＋アニメイト/ブックオフ/HMVで発売日・税込価格1,219円が一致。openBDは978486760帯が全件未登録のため出典付きで手動昇格。",
   "pages": 198,
-  "pages_basis": "digital（FANZA）"
+  "pages_basis": "digital（FANZA）",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601303",
@@ -1104,7 +1140,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601303.jpg",
   "image_license_confirmed": false,
   "description": "孕ませ率100%！！膣内射精配信！！オナニー配信をしているハルカちゃん（処女）。そのハルカちゃんが真剣に妊娠したいと、種付け相手を募集し始めた！ハルカちゃんに選ばれるには、孕ませ率でアピールするしかない！という訳で僕『kenji』は「絶対に孕ませます」という配信を始めたのだ！こんなのに応募くるのかな？と思っていたが、孕みたい女性は思っているよりもずっと多かったので、孕ませてみた！ハルカちゃんを孕ませたい想いは届くのか？『孕ませチャンネル』配信だ！！目指せ種付け配信者〈全5話〉",
   "source": "NDL/書店公式",
@@ -1112,7 +1148,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌に成年コミックの注記あり、レーベル MUJIN COMICS",
-  "verified_note": "NDL書誌（本体1,109円・成年コミック明記）＋アニメイト/ブックオフ/HMVで発売日・税込価格1,219円が一致。openBDは978486760帯が全件未登録のため出典付きで手動昇格。"
+  "verified_note": "NDL書誌（本体1,109円・成年コミック明記）＋アニメイト/ブックオフ/HMVで発売日・税込価格1,219円が一致。openBDは978486760帯が全件未登録のため出典付きで手動昇格。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601310",
@@ -1130,7 +1167,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601310.jpg",
   "image_license_confirmed": false,
   "description": "初めての勃起ち×ぽ、よぉく見せて…エッチなお姉さん達に優しく犯●れちゃう！同級生に「子供っぽい」とバカにされ、背伸びをして‘ママ活’を始めた主人公だったが、やってきたのは担任の佐倉先生だった！そのまま家へ連れ込まれ、佐倉先生の手コキで精通してしまう！そこへ他の女教師達も合流して！？『ボクのはじめてのママ活〜女教師達の性徒指導〜』",
   "source": "NDL/書店公式",
@@ -1140,7 +1177,8 @@
   "adult_evidence": "NDL書誌に成年コミックの注記あり、レーベル MUJIN COMICS",
   "verified_note": "NDL書誌（本体1,109円・成年コミック明記）＋アニメイト/ブックオフ/HMVで発売日・税込価格1,219円が一致。openBDは978486760帯が全件未登録のため出典付きで手動昇格。",
   "pages": 191,
-  "pages_basis": "digital（FANZA）"
+  "pages_basis": "digital（FANZA）",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601358",
@@ -1169,7 +1207,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601358.jpg",
   "image_license_confirmed": false,
   "description": "いとこ同士の理子と康太は、ひょんなことから一つ屋根の下で暮らすことに。かつては一緒にお風呂に入るほど無邪気な関係だったふたり――けれど、今はもう、お互いを強く意識せずにはいられない年頃。距離が近すぎる日常に、戸惑いと高鳴る鼓動が交差する。そんな或る夜。親が急な仕事で戻れなくなり、狭いアパートには、性の息吹に揺れる男女ふたりきり。――触れたい。でも、触れてはいけない。その一線を超えたのは、熱を帯びた視線と、静寂をやぶる夜だった！！叙情と発情の匠・星憑ネオン。が描く青春派ハードエロス！！思春期の抑えられない欲望の奔流を描ききる令和の同棲物語！！",
   "source": "NDL/書店公式",
@@ -1179,7 +1217,8 @@
   "adult_evidence": "NDL書誌に成年コミックの注記あり、レーベル MUJIN COMICS",
   "verified_note": "NDL書誌（本体1,109円・成年コミック明記）＋アニメイト/ブックオフ/HMVで発売日・税込価格1,219円が一致。openBDは978486760帯が全件未登録のため出典付きで手動昇格。",
   "pages": 163,
-  "pages_basis": "paper（NDL）"
+  "pages_basis": "paper（NDL）",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601419",
@@ -1201,7 +1240,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601419.jpg",
   "image_license_confirmed": false,
   "description": "ち×ぽの中のふたなりザーメン、ぜんぶ射精してっ!!家族経営をしている小さなカフェに住み込みで働くことになったヒサギ。実は彼女はふたなりであることを隠していた。そんなある日、長女・ナナカにふたなりであることがバレてしまう！しかしナナカもふたなりだと判明する！さらに三女・ニシキまでふたなりで…！？ふたなりどうし、ひとつ屋根の下で絆を深めるならヤることはひとつでしょ♥ヤりざかりふたなり娘達の、ヤりまくりハッピーライフ♥ふたなりはCAFEにいる〈第1話〉／ふたなりはCAFEにいる〈第2話〉／ふたなりはCAFEでヤる／ふたなりCAFEの生ハメ繁盛記（描き下ろし）／FUTANARI式スポーツ整体活用録",
   "source": "NDL/書店公式",
@@ -1209,7 +1248,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌に成年コミックの注記あり、レーベル MUJIN COMICS",
-  "verified_note": "NDL書誌（本体1,109円・成年コミック明記）＋アニメイト/ブックオフ/HMVで発売日・税込価格1,219円が一致。openBDは978486760帯が全件未登録のため出典付きで手動昇格。"
+  "verified_note": "NDL書誌（本体1,109円・成年コミック明記）＋アニメイト/ブックオフ/HMVで発売日・税込価格1,219円が一致。openBDは978486760帯が全件未登録のため出典付きで手動昇格。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601259",
@@ -1227,7 +1267,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601259.jpg",
   "image_license_confirmed": false,
   "description": "ショタの性欲処理はお姉ちゃんの役目！義姉の「甘音」こと「あまねえ」は、弟の「しーくん」にとても甘くて優しい。小さな男の子が大好きな「あまねえ」は、「しーくん」を溺愛するあまり、ご飯もお風呂もおち○ちんのお世話もしてあげることに！しかし「あまねえ」にお世話されてばかりいるとダメになってしまうと考えた「しーくん」は、脱あまねえを目指すのだが……［あまあまあまねえ］女性上位でショタとヤりまくり！『あまあまあまねえ』とその続編『あまあまあまねえS』のほか、多種多様なお姉ちゃん達がショタとセックスする読み切りを4作品収録！柔乃やわの初単行本！！",
   "source": "NDL/書店公式",
@@ -1235,7 +1275,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌に成年コミックの注記あり、レーベル MUJIN COMICS",
-  "verified_note": "NDL書誌（本体1,109円・成年コミック明記）＋アニメイト/ブックオフ/HMVで発売日・税込価格1,219円が一致。openBDは978486760帯が全件未登録のため出典付きで手動昇格。"
+  "verified_note": "NDL書誌（本体1,109円・成年コミック明記）＋アニメイト/ブックオフ/HMVで発売日・税込価格1,219円が一致。openBDは978486760帯が全件未登録のため出典付きで手動昇格。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601297",
@@ -1253,7 +1294,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601297.jpg",
   "image_license_confirmed": false,
   "description": "メスガキにやられまくって降参した僕！でも、尽き果てるまで許してもらえなかった！エロガキを俺のチ〇コでわからせるつもりが、ビッチマ〇コにめちゃくちゃ指導されてしまった！",
   "source": "NDL/書店公式",
@@ -1263,7 +1304,8 @@
   "adult_evidence": "NDL書誌に成年コミックの注記あり、レーベル MUJIN COMICS",
   "verified_note": "NDL書誌（本体1,109円・成年コミック明記）＋アニメイト/ブックオフ/HMVで発売日・税込価格1,219円が一致。openBDは978486760帯が全件未登録のため出典付きで手動昇格。",
   "pages": 180,
-  "pages_basis": "paper（NDL）"
+  "pages_basis": "paper（NDL）",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866747545",
@@ -1286,7 +1328,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866747545.jpg",
   "image_license_confirmed": false,
   "description": "路地裏で男たちに組み敷かれた澪（みお）は、身体に新たな快楽を刻み込まれてしまう。初めて目覚めた、自分の中の内なるマゾ。もう夫とのセックスでは満たされない！ 倒錯した肉欲を満たすため、彼女は再びあの路地裏へと足を踏み入れる──巻頭作『ひとづまドリーミン』を中心に、決して明かすことができない淫らな秘密を抱えた人妻たちを大胆に描き切る！借金を抱えた妹と一緒に淫乱人妻がAV堕ちする『姉妹妻サンド』。エロ声人妻がお隣の童貞エロ漫画家に実践指導『オホ声嫁とおシコリ男子』。その他『ねとられ義姉さんドキドキ同居生活！？』『フィジカル奥さん』『パンスト女上司は元AV男優なヒラ社員に欲情する』『湯けむり温泉人妻慕情』の7作品！山田タヒチの筆致がうなりをあげて炸裂する、淫乱人妻作品集！",
   "source": "NDL/書店公式",
@@ -1294,7 +1336,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "成人向けレーベル MDコミックスNEO（メディアックス）の単行本",
-  "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ/HMV等）の2系統で一致。発売日は書店発売日を採用（NDLの出版年月は奥付月でずれる場合あり）。"
+  "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ/HMV等）の2系統で一致。発売日は書店発売日を採用（NDLの出版年月は奥付月でずれる場合あり）。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866747484",
@@ -1312,7 +1355,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866747484.jpg",
   "image_license_confirmed": false,
   "description": "キモ教師が、洗脳アプリで青春の思い出を“上書き保存”する──！ 同じ男子を想う未来（みく）とハル。そんなふたりの世界に、ひとりの教師・木塚が入り込む。アプリでふたりを従順な傀儡（くぐつ）へと変え、神聖な処女膜を突き破り、汚いアナルを舐めさせる！やがて甘酸っぱい初恋の思い出は消え去り、キモ教師への盲目的な愛情が残されて……。強気な少女が心身ともに完全服従！ たまちゆきが描く、徹底的な青春破壊。恋する少女の乙女の部分は、想い人のペニスを受け入れることはかなわず、キモ教師のザーメンで穢し尽くされる。",
   "source": "NDL/書店公式",
@@ -1320,7 +1363,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "成人向けレーベル MDコミックスNEO（メディアックス）の単行本",
-  "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ/HMV等）の2系統で一致。発売日は書店発売日を採用（NDLの出版年月は奥付月でずれる場合あり）。"
+  "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ/HMV等）の2系統で一致。発売日は書店発売日を採用（NDLの出版年月は奥付月でずれる場合あり）。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866747491",
@@ -1364,7 +1408,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866747491.jpg",
   "image_license_confirmed": false,
   "description": "息子の友人・日吉くんに密かな片想いを抱く絵梨子。秘めた想いを紛らわすため、“A子”と名乗りマッチングアプリで男漁りを繰り返していた。ある日、彼女はアプリで日吉くんと瓜二つの少年を見つけて──！エロ可愛い“友達のお母さん”の魅力をたっぷり詰め込んだ『ダチママ』シリーズを中心に、違法おっパブ潜入捜査のはずが男たちの手管に逆に発情させられる美人捜査官の『えちえち捜査官ウサ菜！』、フェラが好きすぎて本番にたどり着けない夫婦の『お口でGO！』など全8作品を収録。艶めくオトナのお姉さんたちが、SEXに溺れ乱れまくる姿──特等席でご覧あれ！",
   "source": "NDL/書店公式",
@@ -1374,7 +1418,8 @@
   "adult_evidence": "成人向けレーベル MDコミックスNEO（メディアックス）の単行本",
   "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ/HMV等）の2系統で一致。発売日は書店発売日を採用（NDLの出版年月は奥付月でずれる場合あり）。",
   "pages": 199,
-  "pages_basis": "digital（まんが王国）"
+  "pages_basis": "digital（まんが王国）",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866747514",
@@ -1432,7 +1477,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866747514.jpg",
   "image_license_confirmed": false,
   "description": "『壊れた少女』をテーマに描き続ける気鋭の作家、おとぎりふあ初単行本！不幸のどん底に沈む美しい少女たち。彼女らは幸せを勝ち取ることができるか！？相手は見知らぬ男、担任教師、そして実の家族…！今日は兄が相手、そして明日は父親が…！？華奢な身体で男たちの赤く腫れた怒張を受け入れる！！",
   "source": "NDL/書店公式",
@@ -1442,7 +1487,8 @@
   "adult_evidence": "成人向けレーベル MDコミックスNEO（メディアックス）の単行本",
   "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ/HMV等）の2系統で一致。発売日は書店発売日を採用（NDLの出版年月は奥付月でずれる場合あり）。",
   "pages": 116,
-  "pages_basis": "paper（NDL）"
+  "pages_basis": "paper（NDL）",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866747477",
@@ -1460,7 +1506,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866747477.jpg",
   "image_license_confirmed": false,
   "description": "姉の友達から狙われている！ 金髪デカ乳な彼女は、主人公・篤人（あつと）が巨根なことを知るや、トイレにまで乱入してきて興味津々。立派な股間をオモチャにされまくり、気付けば童貞まで奪われて……！ いっぽうの篤人の姉・麻央（まお）も、弟たちのイチャイチャにあてられ職場の部下をつまみ食いしてストレス発散！？ムラムラを持て余した巨乳美女たち！ 眼前に迫るデカパイの圧に、男たちの理性はあっさり崩壊。進め、貪れ！ 本能のままに雌肉をたいらげろ！！収録作品：『先輩と宅飲みで』『姉友に俺の×××を狙われている！』『モトカノカノママ』『モトカノカノママ続』『強面女教師は流されがち』『初夏とプール掃除と競泳水着』『部長と聖夜に』『厳格会長のハメ外し』『夏休み、日焼けお姉さん』『超甘々姉』全10作品",
   "source": "NDL/書店公式",
@@ -1468,7 +1514,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "成人向けレーベル MDコミックスNEO（メディアックス）の単行本",
-  "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ/HMV等）の2系統で一致。発売日は書店発売日を採用（NDLの出版年月は奥付月でずれる場合あり）。"
+  "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ/HMV等）の2系統で一致。発売日は書店発売日を採用（NDLの出版年月は奥付月でずれる場合あり）。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866747422",
@@ -1486,7 +1533,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866747422.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -1494,7 +1541,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "成人向けレーベル MDコミックスNEO（メディアックス）の単行本",
-  "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ/HMV等）の2系統で一致。発売日は書店発売日を採用（NDLの出版年月は奥付月でずれる場合あり）。"
+  "verified_note": "NDL書誌＋書店公式ページ（アニメイト/ゲーマーズ/HMV等）の2系統で一致。発売日は書店発売日を採用（NDLの出版年月は奥付月でずれる場合あり）。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784863499928",
@@ -1512,7 +1560,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784863499928.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -1520,7 +1568,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」（本体1350円）＋アニメイト分類「男性大人向け」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784863499973",
@@ -1538,7 +1587,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784863499973.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -1546,7 +1595,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」（本体1260円）",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784863499966",
@@ -1564,7 +1614,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784863499966.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -1572,7 +1622,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト分類「男性大人向け」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784863499959",
@@ -1590,7 +1641,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784863499959.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -1598,7 +1649,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト分類「男性大人向け」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784863499980",
@@ -1616,7 +1668,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784863499980.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -1624,7 +1676,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト分類「男性大人向け」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868200024",
@@ -1642,7 +1695,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868200024.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -1650,7 +1703,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト分類「男性大人向け」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868200079",
@@ -1668,7 +1722,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868200079.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -1676,7 +1730,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」（本体1380円）＋アニメイト分類「男性大人向け」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868200062",
@@ -1694,7 +1749,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868200062.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -1702,7 +1757,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト分類「男性大人向け」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868200055",
@@ -1720,7 +1776,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868200055.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -1728,7 +1784,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」（本体1380円）＋ゲーマーズ「成年向け」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868200048",
@@ -1746,7 +1803,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868200048.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -1754,7 +1811,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」（本体1350円）",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784894659636",
@@ -1772,7 +1830,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784894659636.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -1780,7 +1838,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」・NDLC Y85＋アニメイト「男性大人向け」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784894659650",
@@ -1798,7 +1857,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784894659650.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -1806,7 +1865,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」・Y85＋アニメイト「男性大人向け」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784894659667",
@@ -1824,7 +1884,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784894659667.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -1832,7 +1892,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」・Y85＋アニメイト／ゲーマーズ「成年向け」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784894659681",
@@ -1850,7 +1911,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784894659681.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -1858,7 +1919,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」・Y85＋アニメイト「男性大人向け」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784894659704",
@@ -1876,7 +1938,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784894659704.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -1884,7 +1946,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」・Y85＋ほんのひきだし「（成）」表記",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784894659810",
@@ -1902,7 +1965,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784894659810.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -1910,7 +1973,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」・Y85＋アニメイト「男性大人向け」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784894659827",
@@ -1928,7 +1992,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784894659827.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -1936,7 +2000,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」・Y85＋ゲーマーズ「成年向け書籍」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784894659841",
@@ -1954,7 +2019,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784894659841.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -1962,7 +2027,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」・Y85＋ほんのひきだし「（成）」（HMVは税込1790円表記で1円差、アニメイト／ブックオフの1789円を採用）",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784861174735",
@@ -1980,7 +2046,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784861174735.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -1988,7 +2054,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」・Y85＋アニメイト「男性大人向け」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784861174841",
@@ -2006,7 +2073,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784861174841.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2014,7 +2081,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋丸善ジュンク堂「成年向け2ndコミックス」（発売日は丸善／ゲーマーズ採用）",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784861174919",
@@ -2032,7 +2100,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784861174919.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2040,7 +2108,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」・Y85＋ゲーマーズ「成年向け」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784861174926",
@@ -2058,7 +2127,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784861174926.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2066,7 +2135,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」・Y85＋アニメイト「男性大人向け」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784861174957",
@@ -2084,7 +2154,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784861174957.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2092,7 +2162,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」・Y85＋ほんのひきだし新刊一覧で「（成）」（NDL出版年月は2026.1＝奥付月）",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784777832873",
@@ -2110,7 +2181,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784777832873.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2118,7 +2189,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」・Y85＋アニメイト「男性大人向け」（NDL出版事項は辰巳出版、シリーズは富士美コミックス）",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784777832934",
@@ -2136,7 +2208,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784777832934.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2144,7 +2216,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト「男性大人向け」（NDL出版年月は2025.9と月ずれ）",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784777832422",
@@ -2162,7 +2235,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784777832422.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2170,7 +2243,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」・Y85＋駿河屋「アダルト」カテゴリ",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784777833085",
@@ -2188,7 +2262,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784777833085.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2196,7 +2270,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋タイトルに「Adult Edition」、アニメイト「男性大人向け」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823608384",
@@ -2214,7 +2289,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823608384.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2222,7 +2297,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823609411",
@@ -2240,7 +2316,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823609411.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2248,7 +2324,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823608728",
@@ -2266,7 +2343,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823608728.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2274,7 +2351,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」（書店表題は「もっと！ぼくたちはお姉ちゃんの虜 2巻」）",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601327",
@@ -2292,7 +2370,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601327.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2300,7 +2378,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」（本体1109円）",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601280",
@@ -2318,7 +2397,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601280.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2326,7 +2405,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」（本体1109円）",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601471",
@@ -2344,7 +2424,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601471.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2352,7 +2432,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」（本体1109円）",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866747439",
@@ -2370,7 +2451,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866747439.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2378,7 +2459,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」（本体1245円）",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866747460",
@@ -2396,7 +2478,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866747460.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2404,7 +2486,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」（本体1300円）",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866747507",
@@ -2422,7 +2505,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866747507.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2430,7 +2513,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」（本体1300円）",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866747538",
@@ -2448,7 +2532,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866747538.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2456,7 +2540,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」（本体1300円）",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120322",
@@ -2474,7 +2559,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120322.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2482,7 +2567,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋ゲーマーズ成年向け分類",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120346",
@@ -2500,7 +2586,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120346.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2508,7 +2594,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋丸善ジュンク堂・アニメイト「男性大人向け」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120407",
@@ -2526,7 +2613,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120407.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2534,7 +2621,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト「男性大人向け」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120414",
@@ -2552,7 +2640,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120414.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2560,7 +2648,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋ゲーマーズ成年コミック分類・駿河屋成人向け表記",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120445",
@@ -2578,7 +2667,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120445.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2586,7 +2675,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋ほんのひきだし「（成）」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120490",
@@ -2604,7 +2694,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120490.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2612,7 +2702,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイトJAN一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120513",
@@ -2630,7 +2721,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120513.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2638,7 +2729,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋丸善ジュンク堂・駿河屋アダルト分類",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120544",
@@ -2656,7 +2748,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120544.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2664,7 +2756,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋ゲーマーズ「成年向け書籍」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120575",
@@ -2682,7 +2775,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120575.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2690,7 +2783,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋ゲーマーズ「成年向け書籍」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120582",
@@ -2708,7 +2802,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120582.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2716,7 +2810,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋ブックオフ公式・Reader Store書誌",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120636",
@@ -2734,7 +2829,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120636.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2742,7 +2837,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋駿河屋「アダルトコミック」・アニメイト「男性大人向け」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120674",
@@ -2760,7 +2856,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120674.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2768,7 +2864,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト「男性大人向け」・丸善ジュンク堂",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120667",
@@ -2786,7 +2883,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120667.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2794,7 +2891,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト「男性大人向け」・丸善ジュンク堂（書店表記は「ヤバイほど好きっ♡」）",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120698",
@@ -2812,7 +2910,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120698.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2820,7 +2918,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋出版社新刊案内「成年マーク付き」・丸善ジュンク堂",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120711",
@@ -2838,7 +2937,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120711.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2846,7 +2945,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋出版社新刊案内「成年マーク付き」・アニメイト",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120759",
@@ -2864,7 +2964,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120759.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2872,7 +2972,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋出版社新刊案内「成年マーク付き」・丸善ジュンク堂",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120773",
@@ -2890,7 +2991,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120773.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2898,7 +2999,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋出版社新刊案内「成年マーク付き」・丸善ジュンク堂",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120780",
@@ -2916,7 +3018,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120780.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2924,7 +3026,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋出版社「成人向けコミックス注文書」・丸善ジュンク堂",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120858",
@@ -2942,7 +3045,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120858.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2950,7 +3053,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋駿河屋「成人向け商品」表記",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120865",
@@ -2968,7 +3072,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120865.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -2976,7 +3080,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト「男性大人向け」・ほんのひきだし「（成）」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120872",
@@ -2994,7 +3099,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120872.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3002,7 +3107,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋ゲーマーズ「成年向け書籍」",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784799220160",
@@ -3020,7 +3126,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784799220160.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3028,7 +3134,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト・駿河屋",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784799220252",
@@ -3046,7 +3153,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784799220252.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3054,7 +3161,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト・駿河屋",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784799220269",
@@ -3072,7 +3180,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784799220269.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3080,7 +3188,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト・駿河屋・ゲーマーズ",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784799220276",
@@ -3098,7 +3207,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784799220276.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3106,7 +3215,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784799220283",
@@ -3124,7 +3234,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784799220283.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3132,7 +3242,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋丸善ジュンク堂・ゲーマーズ・アニメイト（駿河屋のみ発売日3/25表記）",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784799220405",
@@ -3150,7 +3261,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784799220405.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3158,7 +3269,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋丸善ジュンク堂・アニメイト",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784799220412",
@@ -3176,7 +3288,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784799220412.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3184,7 +3296,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋丸善ジュンク堂・駿河屋・ゲーマーズ",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784799220429",
@@ -3202,7 +3315,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784799220429.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3210,7 +3323,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト・ゲーマーズ（アンソロジー）",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784799220474",
@@ -3228,7 +3342,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784799220474.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3236,7 +3350,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784799220580",
@@ -3254,7 +3369,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784799220580.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3262,7 +3377,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト・ゲーマーズ・駿河屋",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784799220801",
@@ -3280,7 +3396,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784799220801.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3288,7 +3404,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト・ゲーマーズ",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784799220917",
@@ -3306,7 +3423,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784799220917.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3314,7 +3431,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト・ゲーマーズ・丸善ジュンク堂",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784799220993",
@@ -3332,7 +3450,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784799220993.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3340,7 +3458,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋駿河屋・ゲーマーズ",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784799221020",
@@ -3358,7 +3477,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784799221020.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3366,7 +3485,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋ゲーマーズ・駿河屋",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784799221136",
@@ -3384,7 +3504,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784799221136.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3392,7 +3512,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋ゲーマーズ・丸善ジュンク堂",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868200017",
@@ -3410,7 +3531,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868200017.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3418,7 +3539,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋セブンネット・アニメイト・ゲーマーズ成年向け表記",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868200123",
@@ -3436,7 +3558,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868200123.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3444,7 +3566,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト・HMV",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784776992691",
@@ -3462,7 +3585,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784776992691.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3470,7 +3593,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋丸善ジュンク堂・アニメイト・ゲーマーズ",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784776992714",
@@ -3488,7 +3612,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784776992714.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3496,7 +3620,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784776992721",
@@ -3514,7 +3639,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784776992721.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3522,7 +3647,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784776992752",
@@ -3540,7 +3666,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784776992752.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3548,7 +3674,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784776992769",
@@ -3566,7 +3693,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784776992769.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3574,7 +3701,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋ゲーマーズ・アニメイト",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866538631",
@@ -3592,7 +3720,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866538631.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3600,7 +3728,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト・ほんのひきだし「（成）」",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866538761",
@@ -3618,7 +3747,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866538761.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3626,7 +3755,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋丸善ジュンク堂・駿河屋・ほんのひきだし「（成）」",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866538778",
@@ -3644,7 +3774,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866538778.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3652,7 +3782,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋ゲーマーズ成年向け・ほんのひきだし「（成）」",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866538808",
@@ -3670,7 +3801,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866538808.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3678,7 +3809,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト「男性大人向け」・出版社公式注文書",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866538679",
@@ -3696,7 +3828,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866538679.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3704,7 +3836,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト「男性大人向け」・出版社公式注文書",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866538815",
@@ -3722,7 +3855,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866538815.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3730,7 +3863,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋出版社公式注文書（書店ページ直接確認は次回）",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866538686",
@@ -3748,7 +3882,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866538686.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3756,7 +3890,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト・ほんのひきだし「（成）」・注文書",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866538839",
@@ -3774,7 +3909,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866538839.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3782,7 +3917,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋ほんのひきだし「（成）」・注文書",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866538846",
@@ -3800,7 +3936,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866538846.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3808,7 +3944,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋ほんのひきだし「（成）」・注文書",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866538884",
@@ -3826,7 +3963,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866538884.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3834,7 +3971,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋ほんのひきだし「（成）」",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866538907",
@@ -3852,7 +3990,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866538907.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3860,7 +3998,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋ほんのひきだし「（成）」",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866538914",
@@ -3878,7 +4017,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866538914.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3886,7 +4025,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト「男性大人向け」・ほんのひきだし「（成）」",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866539027",
@@ -3904,7 +4044,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866539027.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3912,7 +4052,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋ほんのひきだし「（成）」",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866539089",
@@ -3930,7 +4071,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866539089.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3938,7 +4079,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト「男性大人向け」・ほんのひきだし「（成）」",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866539096",
@@ -3956,7 +4098,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866539096.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3964,7 +4106,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト「男性大人向け」・ほんのひきだし「（成）」",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866539102",
@@ -3982,7 +4125,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866539102.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3990,7 +4133,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋ほんのひきだし「（成）」",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866539188",
@@ -4008,7 +4152,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866539188.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4016,7 +4160,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋ゲーマーズ成年向け・ほんのひきだし「（成）」・注文書",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866539201",
@@ -4034,7 +4179,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866539201.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4042,7 +4187,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "出版社公式注文書「☆成年コミックス」＋ほんのひきだし「（成）」・ゲーマーズ成年向け分類",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866539171",
@@ -4060,7 +4206,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866539171.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4068,7 +4214,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "出版社公式注文書「☆成年コミックス」＋ほんのひきだし「（成）」・ゲーマーズ／アニメイト",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866539225",
@@ -4086,7 +4233,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866539225.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4094,7 +4241,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "出版社公式注文書「☆成年コミックス」＋丸善ジュンク堂・ほんのひきだし「（成）」・ゲーマーズ",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866539324",
@@ -4112,7 +4260,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866539324.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4120,7 +4268,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "ほんのひきだし「（成）」＋丸善ジュンク堂・ゲーマーズ成年向け分類",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866539331",
@@ -4138,7 +4287,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866539331.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4146,7 +4295,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "ほんのひきだし「（成）」＋丸善ジュンク堂・カーリル書誌・ゲーマーズ成年向け",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866539348",
@@ -4164,7 +4314,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866539348.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4172,7 +4322,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "ほんのひきだし「（成）」＋アニメイト「男性大人向け」・HMV",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866539294",
@@ -4190,7 +4341,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866539294.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4198,7 +4349,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋ほんのひきだし「（成）」・ゲーマーズ／アニメイト成年向け",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866539355",
@@ -4216,7 +4368,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866539355.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4224,7 +4376,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "ほんのひきだし「（成）」＋丸善ジュンク堂・カーリル書誌・アニメイト「男性大人向け」",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866539393",
@@ -4242,7 +4395,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866539393.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4250,7 +4403,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "ほんのひきだし「（成）」＋アニメイト・カーリル書誌・ゲーマーズ成年向け",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866539409",
@@ -4268,7 +4422,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866539409.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4276,7 +4430,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "ほんのひきだし「（成）」＋カーリル書誌・出版社公式注文書・ゲーマーズ／アニメイト成年向け",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866539249",
@@ -4294,7 +4449,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866539249.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4302,7 +4457,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "ほんのひきだし成人向け欄「（成）」＋丸善ジュンク堂・ゲーマーズ18歳以上制限",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866539546",
@@ -4320,7 +4476,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866539546.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4328,7 +4484,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "ほんのひきだし成人向け欄「（成）」＋丸善ジュンク堂・アニメイト「男性大人向け」",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866539485",
@@ -4346,7 +4503,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866539485.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4354,7 +4511,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "ほんのひきだし成人向け欄「（成）」＋丸善ジュンク堂・アニメイト「男性大人向け」・カーリル書誌",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866539362",
@@ -4372,7 +4530,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866539362.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4380,7 +4538,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "ほんのひきだし成人向け欄「（成）」＋丸善ジュンク堂・カーリル書誌・ゲーマーズ成年向け",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866539379",
@@ -4398,7 +4557,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866539379.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4406,7 +4565,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "ほんのひきだし成人向け欄「（成）」＋丸善ジュンク堂・カーリル書誌・ゲーマーズ成年向け",
-  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌／出版社公式＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823608117",
@@ -4424,7 +4584,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823608117.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4432,7 +4592,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823608254",
@@ -4450,7 +4611,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823608254.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4458,7 +4619,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823608278",
@@ -4476,7 +4638,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823608278.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4484,7 +4646,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823608506",
@@ -4502,7 +4665,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823608506.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4510,7 +4673,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823608599",
@@ -4528,7 +4692,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823608599.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4536,7 +4700,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823608612",
@@ -4554,7 +4719,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823608612.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4562,7 +4727,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823608629",
@@ -4580,7 +4746,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823608629.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4588,7 +4754,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823608636",
@@ -4606,7 +4773,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823608636.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4614,7 +4781,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823608735",
@@ -4632,7 +4800,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823608735.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4640,7 +4808,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823608834",
@@ -4658,7 +4827,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823608834.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4666,7 +4835,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823608858",
@@ -4684,7 +4854,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823608858.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4692,7 +4862,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823608872",
@@ -4710,7 +4881,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823608872.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4718,7 +4889,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823609039",
@@ -4736,7 +4908,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823609039.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4744,7 +4916,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823609046",
@@ -4762,7 +4935,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823609046.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4770,7 +4943,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823609138",
@@ -4788,7 +4962,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823609138.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4796,7 +4970,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823609145",
@@ -4814,7 +4989,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823609145.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4822,7 +4997,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823609152",
@@ -4840,7 +5016,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823609152.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4848,7 +5024,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823609428",
@@ -4866,7 +5043,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823609428.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4874,7 +5051,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823609527",
@@ -4892,7 +5070,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823609527.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4900,7 +5078,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823609589",
@@ -4918,7 +5097,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823609589.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4926,7 +5105,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823609596",
@@ -4944,7 +5124,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823609596.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4952,7 +5132,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823609602",
@@ -4970,7 +5151,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823609602.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -4978,7 +5159,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823609633",
@@ -4996,7 +5178,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823609633.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5004,7 +5186,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601235",
@@ -5022,7 +5205,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601235.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5030,7 +5213,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601266",
@@ -5048,7 +5232,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601266.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5056,7 +5240,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601273",
@@ -5074,7 +5259,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601273.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5082,7 +5267,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601365",
@@ -5100,7 +5286,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601365.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5108,7 +5294,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601372",
@@ -5126,7 +5313,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601372.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5134,7 +5321,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601440",
@@ -5152,7 +5340,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601440.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5160,7 +5348,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601488",
@@ -5178,7 +5367,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601488.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5186,7 +5375,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋書店公式ページで全項目一致",
-  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784862699640",
@@ -5204,7 +5394,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784862699640.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5212,7 +5402,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋第2系統（出版書誌DB／出版社公式／書店新刊案内）で全項目一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784862699657",
@@ -5230,7 +5421,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784862699657.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5238,7 +5429,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋第2系統（出版書誌DB／出版社公式／書店新刊案内）で全項目一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784862699664",
@@ -5256,7 +5448,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784862699664.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5264,7 +5456,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋第2系統（出版書誌DB／出版社公式／書店新刊案内）で全項目一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784862699701",
@@ -5282,7 +5475,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784862699701.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5290,7 +5483,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋第2系統（出版書誌DB／出版社公式／書店新刊案内）で全項目一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784862699732",
@@ -5308,7 +5502,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784862699732.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5316,7 +5510,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋第2系統（出版書誌DB／出版社公式／書店新刊案内）で全項目一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784862699787",
@@ -5334,7 +5529,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784862699787.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5342,7 +5537,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋第2系統（出版書誌DB／出版社公式／書店新刊案内）で全項目一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784862699800",
@@ -5360,7 +5556,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784862699800.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5368,7 +5564,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋第2系統（出版書誌DB／出版社公式／書店新刊案内）で全項目一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784862699817",
@@ -5386,7 +5583,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784862699817.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5394,7 +5591,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋第2系統（出版書誌DB／出版社公式／書店新刊案内）で全項目一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784862699824",
@@ -5412,7 +5610,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784862699824.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5420,7 +5618,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋第2系統（出版書誌DB／出版社公式／書店新刊案内）で全項目一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784862699831",
@@ -5438,7 +5637,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784862699831.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5446,7 +5645,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋第2系統（出版書誌DB／出版社公式／書店新刊案内）で全項目一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120001",
@@ -5464,7 +5664,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120001.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5472,7 +5672,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋第2系統（出版書誌DB／出版社公式／書店新刊案内）で全項目一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120018",
@@ -5490,7 +5691,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120018.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5498,7 +5699,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋第2系統（出版書誌DB／出版社公式／書店新刊案内）で全項目一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120025",
@@ -5516,7 +5718,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120025.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5524,7 +5726,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋第2系統（出版書誌DB／出版社公式／書店新刊案内）で全項目一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120148",
@@ -5542,7 +5745,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120148.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5550,7 +5753,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋第2系統（出版書誌DB／出版社公式／書店新刊案内）で全項目一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784868120179",
@@ -5568,7 +5772,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784868120179.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5576,7 +5780,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋第2系統（出版書誌DB／出版社公式／書店新刊案内）で全項目一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866537825",
@@ -5594,7 +5799,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866537825.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5602,7 +5807,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋出版社公式注文書「☆成年コミックス」",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866537863",
@@ -5620,7 +5826,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866537863.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5628,7 +5834,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋出版社公式注文書",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866537870",
@@ -5646,7 +5853,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866537870.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5654,7 +5861,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋出版社公式注文書",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866537900",
@@ -5672,7 +5880,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866537900.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5680,7 +5888,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋出版社公式注文書",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866537887",
@@ -5698,7 +5907,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866537887.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5706,7 +5915,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋出版社公式注文書",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866537894",
@@ -5724,7 +5934,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866537894.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5732,7 +5942,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋出版社公式注文書",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866537917",
@@ -5750,7 +5961,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866537917.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5758,7 +5969,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋出版社公式注文書",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866537924",
@@ -5776,7 +5988,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866537924.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5784,7 +5996,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋出版社公式注文書",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866537931",
@@ -5802,7 +6015,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866537931.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5810,7 +6023,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋出版社公式注文書",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866538099",
@@ -5828,7 +6042,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866538099.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5836,7 +6050,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋出版社公式注文書",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866538129",
@@ -5854,7 +6069,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866538129.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5862,7 +6077,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋出版社公式注文書",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784866538136",
@@ -5880,7 +6096,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784866538136.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5888,7 +6104,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋出版社公式注文書",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823606212",
@@ -5906,7 +6123,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823606212.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5914,7 +6131,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌を直接確認：注記「成年コミック」・シリーズGOT COMICS・定価1100円（本体）",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784823607226",
@@ -5932,7 +6150,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784823607226.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5940,7 +6158,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌を直接確認：注記「成年コミック」・シリーズGOT COMICS・定価1200円（本体）",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867600719",
@@ -5958,7 +6177,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867600719.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5966,7 +6185,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋月別新刊案内（三洋堂書店等）で発売日・価格一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867600726",
@@ -5984,7 +6204,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867600726.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -5992,7 +6212,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋月別新刊案内（三洋堂書店等）で発売日・価格一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867600733",
@@ -6010,7 +6231,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867600733.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -6018,7 +6239,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋月別新刊案内（三洋堂書店等）で発売日・価格一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867600887",
@@ -6036,7 +6258,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867600887.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -6044,7 +6266,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋月別新刊案内（三洋堂書店等）で発売日・価格一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867600894",
@@ -6062,7 +6285,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867600894.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -6070,7 +6293,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋月別新刊案内（三洋堂書店等）で発売日・価格一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867600900",
@@ -6088,7 +6312,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867600900.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -6096,7 +6320,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋月別新刊案内（三洋堂書店等）で発売日・価格一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867600962",
@@ -6114,7 +6339,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867600962.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -6122,7 +6347,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋月別新刊案内（三洋堂書店等）で発売日・価格一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601006",
@@ -6140,7 +6366,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601006.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -6148,7 +6374,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋月別新刊案内（三洋堂書店等）で発売日・価格一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601013",
@@ -6166,7 +6393,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601013.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -6174,7 +6401,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋月別新刊案内（三洋堂書店等）で発売日・価格一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601044",
@@ -6192,7 +6420,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601044.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -6200,7 +6428,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋月別新刊案内（三洋堂書店等）で発売日・価格一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601051",
@@ -6218,7 +6447,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601051.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -6226,7 +6455,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋月別新刊案内（三洋堂書店等）で発売日・価格一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601082",
@@ -6244,7 +6474,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601082.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -6252,7 +6482,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋月別新刊案内（三洋堂書店等）で発売日・価格一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601099",
@@ -6270,7 +6501,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601099.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -6278,7 +6509,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋月別新刊案内（三洋堂書店等）で発売日・価格一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867601112",
@@ -6296,7 +6528,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867601112.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -6304,7 +6536,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋月別新刊案内（三洋堂書店等）で発売日・価格一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867600740",
@@ -6322,7 +6555,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867600740.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -6330,7 +6563,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋月別新刊案内（三洋堂書店等）で発売日・価格一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867600757",
@@ -6348,7 +6582,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867600757.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -6356,7 +6590,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋月別新刊案内（三洋堂書店等）で発売日・価格一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867600788",
@@ -6374,7 +6609,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867600788.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -6382,7 +6617,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋月別新刊案内（三洋堂書店等）で発売日・価格一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867600818",
@@ -6400,7 +6636,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867600818.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -6408,7 +6644,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋月別新刊案内（三洋堂書店等）で発売日・価格一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867600832",
@@ -6426,7 +6663,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867600832.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -6434,7 +6671,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋月別新刊案内（三洋堂書店等）で発売日・価格一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867600870",
@@ -6452,7 +6690,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867600870.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -6460,7 +6698,8 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋月別新刊案内（三洋堂書店等）で発売日・価格一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  },
  {
   "id": "w-9784867600924",
@@ -6478,7 +6717,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": null,
+  "cover_url": "https://cover.openbd.jp/9784867600924.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -6486,6 +6725,7 @@
   "source_url": "",
   "adult_verified": true,
   "adult_evidence": "NDL書誌の注記「成年コミック」＋月別新刊案内（三洋堂書店等）で発売日・価格一致",
-  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。"
+  "verified_note": "NDL書誌＋第2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
+  "cover_source": "openBD"
  }
 ]

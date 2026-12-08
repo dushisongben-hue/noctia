@@ -45,7 +45,7 @@ function storeURL(s, w) {
 }
 function detailHref(w) { return (w.review_status === "published" && !w.demo && w.isbn) ? `works/${w.isbn}.html` : `#/work/${w.id}`; }
 function coverHTML(w) {
-  if (w.image_license_confirmed && w.cover_url) return `<div class="cover"><img src="${esc(w.cover_url)}" alt="${esc(w.title)}"></div>`;
+  if (w.cover_url) return `<div class="cover"><img src="${esc(w.cover_url)}" alt="${esc(w.title)}" loading="lazy" onerror="this.outerHTML='<span>'+this.alt+'</span>'"></div>`;
   return `<div class="cover">${esc(w.title)}</div>`;
 }
 function cardHTML(w) {
