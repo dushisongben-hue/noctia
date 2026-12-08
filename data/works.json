@@ -639,10 +639,11 @@
   "bonuses": [
    {
     "store": "駿河屋",
-    "bonus_type": "ブロマイド",
     "description": "駿河屋限定2L判オリジナルブロマイド付き（駿河屋限定版。通常版と同価格で特典が無償付属する形態）",
-    "conditions": "駿河屋で対象商品を購入",
-    "source_url": "https://www.suruga-ya.jp/product/detail/XA26406"
+    "source_url": "https://www.suruga-ya.jp/product/detail/XA26406",
+    "type": "ブロマイド",
+    "condition": "駿河屋で対象商品を購入（駿河屋限定版・通常版と同価格で特典付属）",
+    "period": ""
    }
   ],
   "sale": null,
@@ -803,10 +804,11 @@
   "bonuses": [
    {
     "store": "駿河屋",
-    "bonus_type": "ブロマイド",
     "description": "駿河屋限定2L判オリジナルブロマイド付き（駿河屋限定版。通常版と同価格で特典が無償付属する形態）",
-    "conditions": "駿河屋で対象商品を購入",
-    "source_url": "https://www.suruga-ya.jp/product/detail/XA26269"
+    "source_url": "https://www.suruga-ya.jp/product/detail/XA26269",
+    "type": "ブロマイド",
+    "condition": "駿河屋で対象商品を購入（駿河屋限定版・通常版と同価格で特典付属）",
+    "period": ""
    }
   ],
   "sale": null,
