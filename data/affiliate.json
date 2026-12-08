@@ -1,12 +1,12 @@
 {
- "note": "DLsiteはアフィリエイトID「NOCTIA」を登録済み・審査中。承認後にリンクコード発行が可能になる。url_templateは承認後に公式フォーマット（affid形式）へ差し替えること。他店舗は未契約・未設定。",
+ "note": "DLsiteは2026-12-08に不承認。再申請はコンテンツ充実（作品説明・原作情報の追加、収録数増）後に行う。他店舗は未契約・未設定。",
  "stores": [
   {
    "affiliate_id": "NOCTIA",
    "id": "dlsite",
    "name": "DLsite",
    "url_template": "{url}?affiliate_id={affiliate_id}",
-   "status": "審査中（2026-12-08登録、結果は1〜2営業日でメール・管理画面通知）"
+   "status": "不承認（2026-12-08通知）。理由は定型文の複合提示で特定不可。サイト内容の充実後に再申請を検討"
   },
   {
    "affiliate_id": "",
