@@ -58,7 +58,10 @@ def page_html(w, affiliate_stores):
         else:
             store_rows.append(f'<p>{e(s.get("name", ""))}（リンク準備中）</p>')
     stores_html = "".join(store_rows) if store_rows else "<p>販売元リンク準備中</p>"
-    cover_html = f'<div class="cover"><img src="https://cover.openbd.jp/{isbn}.jpg" alt="{e(title, quote=True)}" loading="lazy" onerror="this.outerHTML='<span>'+this.alt+'</span>'"></div>' if isbn else ""
+    cover_html = ""
+    if isbn:
+        _alt = e(title, quote=True)
+        cover_html = '<div class="cover"><img src="https://cover.openbd.jp/' + isbn + '.jpg" alt="' + _alt + '" loading="lazy" onerror="this.remove()"></div>' 
     pages_row = f'<tr><th>ページ数</th><td>{w["pages"]}（{e(w.get("pages_basis") or "")}）</td></tr>' if w.get("pages") else ""
     bonuses = w.get("bonuses") or []
     bonuses_html = "".join(
