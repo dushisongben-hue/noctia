@@ -322,7 +322,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": "https://cover.openbd.jp/9784845869640.jpg",
+  "cover_url": "https://img.hanmoto.com/bd/img/9784845869640.jpg",
   "image_license_confirmed": false,
   "description": "即ハメッ！乱交ッ!!超巨乳ヒロインたちのことごとくを犯し尽くす！",
   "source": "openBD",
@@ -333,7 +333,7 @@
   "verified_note": "発売日: 丸善ジュンク堂・アニメイト2025/09/12。価格: 本体1,200円→税込1,320円。レーベルはNDL/openBD series。",
   "pages": 205,
   "pages_basis": "paper（NDL）",
-  "cover_source": "openBD"
+  "cover_source": "hanmoto"
  },
  {
   "id": "w-9784867721247",
@@ -3585,7 +3585,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": "https://cover.openbd.jp/9784776992691.jpg",
+  "cover_url": "https://img.hanmoto.com/bd/img/9784776992691.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3594,7 +3594,7 @@
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋丸善ジュンク堂・アニメイト・ゲーマーズ",
   "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
-  "cover_source": "openBD"
+  "cover_source": "hanmoto"
  },
  {
   "id": "w-9784776992714",
@@ -3612,7 +3612,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": "https://cover.openbd.jp/9784776992714.jpg",
+  "cover_url": "https://img.hanmoto.com/bd/img/9784776992714.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3621,7 +3621,7 @@
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト",
   "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
-  "cover_source": "openBD"
+  "cover_source": "hanmoto"
  },
  {
   "id": "w-9784776992721",
@@ -3639,7 +3639,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": "https://cover.openbd.jp/9784776992721.jpg",
+  "cover_url": "https://img.hanmoto.com/bd/img/9784776992721.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3648,7 +3648,7 @@
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト",
   "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
-  "cover_source": "openBD"
+  "cover_source": "hanmoto"
  },
  {
   "id": "w-9784776992752",
@@ -3666,7 +3666,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": "https://cover.openbd.jp/9784776992752.jpg",
+  "cover_url": "https://img.hanmoto.com/bd/img/9784776992752.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3675,7 +3675,7 @@
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋アニメイト",
   "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
-  "cover_source": "openBD"
+  "cover_source": "hanmoto"
  },
  {
   "id": "w-9784776992769",
@@ -3693,7 +3693,7 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": "https://cover.openbd.jp/9784776992769.jpg",
+  "cover_url": "https://img.hanmoto.com/bd/img/9784776992769.jpg",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/書店公式",
@@ -3702,7 +3702,7 @@
   "adult_verified": true,
   "adult_evidence": "NDL注記「成年コミック」＋ゲーマーズ・アニメイト",
   "verified_note": "NDL書誌＋書店公式ページの2系統で ISBN・タイトル・作者・発売日・税込価格が一致。発売日は書店発売日を採用。",
-  "cover_source": "openBD"
+  "cover_source": "hanmoto"
  },
  {
   "id": "w-9784866538631",
@@ -7419,8 +7419,8 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": "https://cover.openbd.jp/9784845868667.jpg",
-  "cover_source": "openBD",
+  "cover_url": "https://img.hanmoto.com/bd/img/9784845868667.jpg",
+  "cover_source": "hanmoto",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/出版社公式",
@@ -7446,8 +7446,8 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": "https://cover.openbd.jp/9784845868742.jpg",
-  "cover_source": "openBD",
+  "cover_url": "https://img.hanmoto.com/bd/img/9784845868742.jpg",
+  "cover_source": "hanmoto",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/出版社公式",
@@ -7473,8 +7473,8 @@
   "bonuses": [],
   "sale": null,
   "stores": [],
-  "cover_url": "https://cover.openbd.jp/9784845868834.jpg",
-  "cover_source": "openBD",
+  "cover_url": "https://img.hanmoto.com/bd/img/9784845868834.jpg",
+  "cover_source": "hanmoto",
   "image_license_confirmed": false,
   "description": "",
   "source": "NDL/出版社公式",
