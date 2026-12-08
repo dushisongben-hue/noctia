@@ -128,6 +128,37 @@ def page_html(w, affiliate_stores):
 """
 
 
+
+def gen_magazines():
+    e = html.escape
+    mags = json.loads((ROOT / "data" / "magazines.json").read_text(encoding="utf-8"))
+    rows = "".join(
+        f'<div class="card"><strong>{e(m["name"])}</strong>（{e(m["medium"])}）<br>'
+        f'出版社: {e(m["publisher"])}／刊行: {e(m["frequency"])}<br>'
+        + (f'発売: {e(m["release_day_note"])}<br>' if m.get("release_day_note") else "")
+        + (f'最新確認号: {e(m["latest_issue_date"])}' + (f'／{m["latest_price"]}円' if m.get("latest_price") else "") + '<br>' if m.get("latest_issue_date") else "")
+        + (f'{e(m["note"])}<br>' if m.get("note") else "")
+        + f'<a href="{e(m["official_url"], quote=True)}" rel="nofollow noopener" target="_blank">公式サイト</a></div>'
+        for m in mags)
+    doc = f"""<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="rating" content="adult">
+<title>成人向けコミック誌一覧 | NOCTIA</title>
+<meta name="description" content="現在発行中の成人向けコミック誌（COMIC快楽天、コミックホットミルク、COMIC BAVELほか）の出版社・発売日・価格情報。">
+<link rel="canonical" href="{BASE_URL}/magazines.html">
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+<header><p><a href="./">NOCTIA</a> &gt; コミック誌</p></header>
+<main><h1>成人向けコミック誌一覧（{len(mags)}誌）</h1>
+<p>現在発行中を確認できた成人向けコミック誌です。発売日・価格は確認できた範囲で掲載しています。</p>
+{rows}
+</main>
+<footer><p><a href="./">NOCTIA トップへ</a></p></footer>
+</body></html>"""
+    (ROOT / "magazines.html").write_text(doc, encoding="utf-8")
+    print("magazines.html generated:", len(mags))
+
 def main():
     works = load("works.json")
     affiliate = load("affiliate.json")
@@ -142,7 +173,8 @@ def main():
         p.write_text(page_html(w, affiliate_stores), encoding="utf-8")
         generated.append(w["isbn"])
     # sitemap 再構築
-    urls = [f"{BASE_URL}/"] + [f"{BASE_URL}/works/{i}.html" for i in generated]
+    gen_magazines()
+    urls = [f"{BASE_URL}/", f"{BASE_URL}/magazines.html"] + [f"{BASE_URL}/works/{i}.html" for i in generated]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for i, u in enumerate(urls):

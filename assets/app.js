@@ -9,7 +9,7 @@ window.addEventListener("error", (e) => logError(e.message));
 function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
 function el(html) { const d = document.createElement("div"); d.innerHTML = html; return d; }
 const app = document.getElementById("app");
-let WORKS = [];
+let WORKS = []; let MAGS = [];
 let AFF = { stores: [] };
 const todayStr = () => new Date().toISOString().slice(0, 10);
 
@@ -28,6 +28,7 @@ async function loadData() {
   try { base = await (await fetch("data/works.json")).json(); } catch (e) { logError("works.json読込失敗"); }
   try { demo = await (await fetch("data/demo-works.json")).json(); } catch (e) { logError("demo-works.json読込失敗"); }
   try { AFF = await (await fetch("data/affiliate.json")).json(); } catch (e) { logError("affiliate.json読込失敗"); }
+  try { MAGS = await (await fetch("data/magazines.json")).json(); } catch (e) { logError("magazines.json読込失敗"); }
   const local = LS.get("noctia_works", []);
   const map = new Map();
   [...base, ...demo, ...local].forEach((w) => map.set(w.id, w));
@@ -151,6 +152,8 @@ function pageCalendar() {
   document.getElementById("prev").addEventListener("click", () => { calCursor.setMonth(m - 1); pageCalendar(); });
   document.getElementById("next").addEventListener("click", () => { calCursor.setMonth(m + 1); pageCalendar(); });
 }
+
+function pageMagazines() { setTitle("成人向けコミック誌一覧"); app.innerHTML = `<h1>成人向けコミック誌一覧（${MAGS.length}誌）</h1><p>現在発行中を確認できた成人向けコミック誌です。発売日・価格は確認できた範囲で掲載しています。</p>` + MAGS.map((m) => `<div class="card"><strong>${esc(m.name)}</strong> <span class="badge">${esc(m.medium)}</span><br>出版社: ${esc(m.publisher)}／刊行: ${esc(m.frequency)}<br>${m.release_day_note ? "発売: " + esc(m.release_day_note) + "<br>" : ""}${m.latest_issue_date ? "最新確認号: " + esc(m.latest_issue_date) + (m.latest_price ? "／" + m.latest_price + "円" : "") + "<br>" : ""}${m.note ? esc(m.note) + "<br>" : ""}<a href="${esc(m.official_url)}" rel="nofollow noopener" target="_blank">公式サイト</a></div>`).join(""); }
 function pageBonuses() { setTitle("購入特典一覧"); const rows = []; pub().forEach((w) => (w.bonuses || []).forEach((b) => rows.push({ w, b }))); app.innerHTML = `<h1>購入特典一覧（${rows.length}件）</h1>` + (rows.map(({ w, b }) => `<div class="card"><a href="#/work/${esc(w.id)}">${esc(w.title)}</a> ${w.demo ? '<span class="badge demo">DEMO</span>' : ""}<br>${esc(b.store)}：${esc(b.type)}（条件: ${esc(b.condition || "-")}／期間: ${esc(b.period || "-")}）</div>`).join("") || "<p>特典情報はありません。</p>"); }
 function pageSales() { setTitle("セール情報"); const list = pub().filter((w) => w.sale); app.innerHTML = `<h1>セール情報（${list.length}件）</h1><div class="grid">${list.map(cardHTML).join("") || "<p>セール情報はありません。</p>"}</div>`; bindFav(app); }
 function pageMaster(kind, key) {
@@ -251,6 +254,7 @@ function route() {
     else if (seg[0] === "new") pageNew();
     else if (seg[0] === "calendar") pageCalendar();
     else if (seg[0] === "bonuses") pageBonuses();
+    else if (seg[0] === "magazines") pageMagazines();
     else if (seg[0] === "sales") pageSales();
     else if (seg[0] === "authors") pageMaster("作者", "author");
     else if (seg[0] === "publishers") pageMaster("出版社", "publisher");
