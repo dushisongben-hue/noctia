@@ -142,7 +142,16 @@
   "format": "paper",
   "review_status": "published",
   "demo": false,
-  "bonuses": [],
+  "bonuses": [
+   {
+    "store": "とらのあな",
+    "type": "特製4Pリーフレット",
+    "condition": "とらのあなで通常版を購入",
+    "period": "",
+    "description": "とらのあな公式インフォメーションで購入特典として告知（有償の特製B2タペストリー付き限定版は別枠）",
+    "source_url": "https://news.toranoana.jp/326581"
+   }
+  ],
   "sale": null,
   "stores": [],
   "cover_url": null,
@@ -220,7 +229,16 @@
   "format": "paper",
   "review_status": "published",
   "demo": false,
-  "bonuses": [],
+  "bonuses": [
+   {
+    "store": "とらのあな",
+    "type": "描き下ろしイラストカード",
+    "condition": "とらのあなで通常版を購入",
+    "period": "",
+    "description": "とらのあな公式インフォメーションで購入特典として告知（有償の特製B2タペストリー付き限定版は別枠）",
+    "source_url": "https://news.toranoana.jp/324011"
+   }
+  ],
   "sale": null,
   "stores": [],
   "cover_url": null,
@@ -610,7 +628,16 @@
   "format": "paper",
   "review_status": "published",
   "demo": false,
-  "bonuses": [],
+  "bonuses": [
+   {
+    "store": "とらのあな",
+    "type": "特製A4クリアファイル",
+    "condition": "とらのあなで通常版を購入",
+    "period": "",
+    "description": "とらのあな公式インフォメーションで購入特典として告知（有償のA6アクリルプレート付き限定版とは別枠）",
+    "source_url": "http://news.toranoana.jp/302060"
+   }
+  ],
   "sale": null,
   "stores": [],
   "cover_url": null,
@@ -671,7 +698,16 @@
   "format": "paper",
   "review_status": "published",
   "demo": false,
-  "bonuses": [],
+  "bonuses": [
+   {
+    "store": "メロンブックス",
+    "type": "描き下ろしまんがリーフレット",
+    "condition": "メロンブックスで通常版を購入",
+    "period": "",
+    "description": "4ページ仕様。駿河屋公式の特典単品ページ備考にメロンブックス購入特典と明記され、出版社・発売日が一致するため確定。メロンブックス商品ページ自体では未確認",
+    "source_url": "http://suruga-ya.jp/product/detail/185265990"
+   }
+  ],
   "sale": null,
   "stores": [],
   "cover_url": null,
